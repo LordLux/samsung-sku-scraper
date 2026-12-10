@@ -1,0 +1,200 @@
+    1  Alpha Black
+    4  Amber Yellow
+    1  Aura Black
+    1  Aura Glow
+    1  Aura Green
+    1  Aura Red
+   11  Awesome Black
+    6  Awesome Blue
+    2  Awesome Charcoal
+    1  Awesome Emerald Green
+    4  Awesome Graphite
+    3  Awesome Gray
+    2  Awesome Graygreen
+    4  Awesome Iceblue
+    2  Awesome Icyblue
+    4  Awesome Lavender
+    4  Awesome Lemon
+    2  Awesome Lightgray
+    6  Awesome Lilac
+    4  Awesome Lime
+    1  Awesome Midnight Blue
+    3  Awesome Mint
+    6  Awesome Navy
+    2  Awesome Olive
+    2  Awesome Peach
+    2  Awesome Pink
+    1  Awesome Sapphire Blue
+    1  Awesome Silver
+    8  Awesome Violet
+    1  Awesome Violet Glow
+   14  Awesome White
+    4  Beige
+   81  Black
+    1  Black Mist
+    1  Blaze Blue
+    1  Blitz Blue
+   56  Blue
+    7  Blue Black
+    2  Blue Shadow
+    1  Blueberry
+    2  Blueblack
+    4  Bora Purple
+    2  Brown
+    3  Burgundy
+    1  Burgundy Red
+    1  Butter Yellow
+    1  Camel
+    1  Cloud Lavendar
+    1  Cloud Mint
+    2  Cloud Navy
+    1  Cloud Red
+    1  Cloud White
+    7  Cobalt Violet
+    2  Copper
+    1  Coral Red
+    3  Coralred
+    4  Crafted Black
+   18  Cream
+    9  Dark Blue
+    1  Dark Gray
+    1  Dark Violet
+    3  Deep Green
+    3  Docomo
+    1  Edge Titanium Icyblue
+    1  Edge Titanium Jetblack
+    1  Edge Titanium Silver
+    7  Gold
+   27  Graphite
+   43  Gray
+    2  Graygreen
+   40  Green
+    1  Green Shadow
+    1  Haze Orange
+    2  Icy Blue
+    3  Icyblue
+    1  Indigo Blue
+    4  Jade Green
+    3  Jetblack
+   13  Lavender
+   17  Light Blue
+    4  Light Gray
+   14  Light Green
+    3  Light Pink
+    4  Light Violet
+    4  Lime
+    1  Limelight Green
+    1  Luxe Violet
+    6  Marble Gray
+   17  Mint
+    1  Moonlight Silver
+    2  Mystic Black
+    3  Mystic Bronze
+    2  Mystic Gray
+    1  Mystic Green
+    2  Mystic Navy
+    3  Mystic Silver
+    2  Mystic White
+    5  Navy
+    1  Navy Blue
+    1  Olive
+    5  Onyx Black
+    5  Orange
+    4  Orange Copper
+    2  Peach
+    1  Peach Pink
+   19  Phantom Black
+    1  Phantom Green
+    1  Phantom Silver
+    6  Phantom White
+   10  Pink
+   11  Pink Gold
+    2  Pinkgold
+    2  Pistachio
+    1  Prism Black
+    1  Prism Blue
+    1  Prism White
+    2  Purple
+    1  Ram Awesomeblue
+    1  Ram Camel
+    1  Ram Forestgreen
+   20  Red
+    1  Rogue Red
+    4  Sandstone Orange
+    4  Sapphire Blue
+    1  Serene Green
+   47  Silver
+   10  Silver Shadow
+    7  Sky Blue
+    1  Spotlight Blue
+    1  Thom Browne
+    3  Titanium Black
+    2  Titanium Blue
+    3  Titanium Gray
+    2  Titanium Green
+    1  Titanium Jetblack
+    2  Titanium Orange
+    1  Titanium Silverblue
+    2  Titanium Violet
+    1  Titanium Whitesilver
+    2  Titanium Yellow
+    1  Trifold Crafted Black
+    1  Velvet Black
+    1  Vibe Violet
+    5  Violet
+    1  Violet Shadow
+    1  Vivid Violet
+   34  White
+   25  Wi Fi
+    3  Wi Fi Beige
+    1  Wi Fi Black
+    6  Wi Fi Graphite
+    1  Wi Fi Green
+    2  Wi Fi Pink Gold
+    2  Wi Fi Silver
+    1  Wifi Dark Gray
+    2  Wifi Graphite
+    2  Wifi Gray
+    2  Wifi Lavender
+    2  Wifi Light Green
+    2  Wifi Mystic Navy
+    2  Wifi Mystic Silver
+    1  Wifi Pink Gold
+    3  Wifi Silver
+    9  Yellow
+--- fallback names (35) ---
+Rose Gold Bt
+Crafted Black
+Titanium White
+Black
+Graphite Bluetooth
+Navy
+Awesome Graygreen
+Burgundy
+Pink Gold
+Light Blue
+Mint
+Lavender
+Awesome Lavender
+Black
+Silver
+Mystic Black
+Gray
+Blue
+Orange Copper
+Titanium Gold
+Cream
+Green
+Pink
+Black
+Violet
+Brown
+Orange
+Purple
+Coralred
+Silver
+Titanium Gray
+Gray
+Awesome Lilac
+White
+Yellow

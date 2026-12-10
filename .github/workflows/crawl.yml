@@ -1,0 +1,115 @@
+name: crawl
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "Task to run"
+        type: choice
+        options:
+          - samsung-cdx-retry
+        default: samsung-cdx-retry
+      minutes:
+        description: "Time budget in minutes (Actions hard cap is 360/job)"
+        type: number
+        default: 210
+
+# Serialize runs: two concurrent crawlers would race on checkpoint pushes.
+concurrency:
+  group: crawler
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install deps
+        run: pip install requests
+
+      - name: Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Start checkpoint push loop (every 10 min)
+        run: |
+          cat > /tmp/push_loop.sh <<'EOF'
+          #!/usr/bin/env bash
+          while true; do
+            sleep 600
+            cd "${GITHUB_WORKSPACE}" || exit 0
+            git add workspace/ 2>/dev/null
+            if ! git diff --cached --quiet; then
+              git commit -q -m "checkpoint: $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" || true
+              git push -q origin HEAD:main || echo "[push-loop] push failed, will retry"
+            fi
+          done
+          EOF
+          chmod +x /tmp/push_loop.sh
+          nohup /tmp/push_loop.sh > /tmp/push_loop.log 2>&1 &
+          echo $! > /tmp/push_loop.pid
+
+      - name: Run crawler (time-boxed)
+        run: |
+          BUDGET_MIN=${{ inputs.minutes }}
+          SECS=$(( BUDGET_MIN * 60 ))
+          echo "time budget: ${BUDGET_MIN} min"
+          set +e
+          timeout -k 120 "$SECS" python scripts/03_backfill_historical.py 2>&1 | tee /tmp/crawl.log
+          RC=${PIPESTATUS[0]}
+          set -e
+          echo "crawler exit code: $RC (124 = time budget reached — expected, state is checkpointed)"
+          if [ "$RC" -ne 0 ] && [ "$RC" -ne 124 ]; then
+            exit "$RC"
+          fi
+
+      - name: Stop push loop
+        if: always()
+        run: |
+          if [ -f /tmp/push_loop.pid ]; then
+            kill "$(cat /tmp/push_loop.pid)" 2>/dev/null || true
+          fi
+          sleep 2
+
+      - name: Final state commit + push
+        if: always()
+        run: |
+          git add workspace/
+          if ! git diff --cached --quiet; then
+            git commit -q -m "state: crawl run finished $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+            git push origin HEAD:main
+          else
+            echo "no workspace changes to push"
+          fi
+
+      - name: Rebuild outputs
+        if: always()
+        run: |
+          python scripts/04_build_outputs.py
+          if ! python scripts/05_clean_for_android.py; then
+            echo "::warning::05 hard-failed (new unmapped color names or null hex) — Android asset NOT updated; curation needed in scripts/android_color_hex.py"
+          fi
+          git add output/
+          if ! git diff --cached --quiet; then
+            git commit -q -m "output: rebuild from latest crawl state [skip ci]"
+            git push origin HEAD:main
+          fi
+
+      - name: Summary
+        if: always()
+        run: |
+          echo "--- crawler tail ---"
+          tail -n 8 /tmp/crawl.log 2>/dev/null || true
+          echo "--- push loop ---"
+          cat /tmp/push_loop.log 2>/dev/null || true
+          echo "--- recent commits ---"
+          git log --oneline -8

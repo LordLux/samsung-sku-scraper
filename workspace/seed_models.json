@@ -1,0 +1,9242 @@
+{
+ "generated_by": "01_seed_models.py",
+ "total_prefixes": 936,
+ "models": {
+  "SM-A013": {
+   "marketing_names": [
+    "Galaxy A01 Core",
+    "Galaxy A3 Core"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A015": {
+   "marketing_names": [
+    "Galaxy A01"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A022": {
+   "marketing_names": [
+    "Galaxy A02"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A025": {
+   "marketing_names": [
+    "Galaxy A02s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A032": {
+   "marketing_names": [
+    "Galaxy A03 Core"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A035": {
+   "marketing_names": [
+    "Galaxy A03"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A037": {
+   "marketing_names": [
+    "Galaxy A03s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A042": {
+   "marketing_names": [
+    "Galaxy A04e"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A045": {
+   "marketing_names": [
+    "Galaxy A04"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A047": {
+   "marketing_names": [
+    "Galaxy A04s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A055": {
+   "marketing_names": [
+    "Galaxy A05"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A057": {
+   "marketing_names": [
+    "Galaxy A05s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A065": {
+   "marketing_names": [
+    "Galaxy A06"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A066": {
+   "marketing_names": [
+    "Galaxy A06 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A075": {
+   "marketing_names": [
+    "Galaxy A07"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A076": {
+   "marketing_names": [
+    "Galaxy A07 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A077": {
+   "marketing_names": [
+    "Galaxy A07s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A085": {
+   "marketing_names": [
+    "Galaxy A08"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A102": {
+   "marketing_names": [
+    "Galaxy A10e"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A105": {
+   "marketing_names": [
+    "Galaxy A10"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A107": {
+   "marketing_names": [
+    "Galaxy A10s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A115": {
+   "marketing_names": [
+    "Galaxy A11"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A125": {
+   "marketing_names": [
+    "Galaxy A12"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A127": {
+   "marketing_names": [
+    "Galaxy A12"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A135": {
+   "marketing_names": [
+    "Galaxy A13"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A136": {
+   "marketing_names": [
+    "Galaxy A13 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A137": {
+   "marketing_names": [
+    "Galaxy A13"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A145": {
+   "marketing_names": [
+    "Galaxy A14"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A146": {
+   "marketing_names": [
+    "Galaxy A14 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A155": {
+   "marketing_names": [
+    "Galaxy A15"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A156": {
+   "marketing_names": [
+    "Galaxy A15 5G",
+    "Galaxy Buddy3"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A1560": {
+   "marketing_names": [
+    "Galaxy A15 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A165": {
+   "marketing_names": [
+    "Galaxy A16"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A166": {
+   "marketing_names": [
+    "Galaxy A16 5G",
+    "Galaxy Buddy4"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A1660": {
+   "marketing_names": [
+    "Galaxy A16 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A175": {
+   "marketing_names": [
+    "Galaxy A17"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A176": {
+   "marketing_names": [
+    "Galaxy A17 5G",
+    "Galaxy Buddy5"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A1760": {
+   "marketing_names": [
+    "Galaxy A17 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A185": {
+   "marketing_names": [
+    "Galaxy A18"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A202": {
+   "marketing_names": [
+    "Galaxy A20e",
+    "Galaxy Jean2"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A205": {
+   "marketing_names": [
+    "Galaxy A20",
+    "Galaxy Wide4"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A207": {
+   "marketing_names": [
+    "Galaxy A20s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A2070": {
+   "marketing_names": [
+    "Galaxy A20s"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A215": {
+   "marketing_names": [
+    "Galaxy A21"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A217": {
+   "marketing_names": [
+    "Galaxy A21s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A225": {
+   "marketing_names": [
+    "Galaxy A22"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A226": {
+   "marketing_names": [
+    "Galaxy A22 5G",
+    "Galaxy A22s 5G",
+    "Galaxy Buddy"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A233": {
+   "marketing_names": [
+    "Galaxy A23 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A235": {
+   "marketing_names": [
+    "Galaxy A23"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A236": {
+   "marketing_names": [
+    "Galaxy A23 5G",
+    "Galaxy A23 5G UW"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A2360": {
+   "marketing_names": [
+    "Galaxy A23 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A245": {
+   "marketing_names": [
+    "Galaxy A24"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A253": {
+   "marketing_names": [
+    "Galaxy A25 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A256": {
+   "marketing_names": [
+    "Galaxy A25 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A2560": {
+   "marketing_names": [
+    "Galaxy A25 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A260": {
+   "marketing_names": [
+    "Galaxy A2 Core"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A266": {
+   "marketing_names": [
+    "Galaxy A26 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A276": {
+   "marketing_names": [
+    "Galaxy A27 5G",
+    "Galaxy Jump5"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A2760": {
+   "marketing_names": [
+    "Galaxy A27 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A300": {
+   "marketing_names": [
+    "Galaxy A3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A3000": {
+   "marketing_names": [
+    "Galaxy A3"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A3009": {
+   "marketing_names": [
+    "Galaxy A3"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A305": {
+   "marketing_names": [
+    "Galaxy A30"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A3050": {
+   "marketing_names": [
+    "Galaxy A40s"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A3051": {
+   "marketing_names": [
+    "Galaxy A40s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A3058": {
+   "marketing_names": [
+    "Galaxy A40s"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A307": {
+   "marketing_names": [
+    "Galaxy A30s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A310": {
+   "marketing_names": [
+    "Galaxy A3(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A315": {
+   "marketing_names": [
+    "Galaxy A31"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A320": {
+   "marketing_names": [
+    "Galaxy A3 (2017)",
+    "Galaxy A3(2017)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A325": {
+   "marketing_names": [
+    "Galaxy A32"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A326": {
+   "marketing_names": [
+    "Galaxy A32 5G",
+    "Galaxy Jump"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A336": {
+   "marketing_names": [
+    "Galaxy A33 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A3360": {
+   "marketing_names": [
+    "Galaxy A33 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A346": {
+   "marketing_names": [
+    "Galaxy A34 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A3460": {
+   "marketing_names": [
+    "Galaxy A34 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A356": {
+   "marketing_names": [
+    "Galaxy A35 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A3560": {
+   "marketing_names": [
+    "Galaxy A35 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A366": {
+   "marketing_names": [
+    "Galaxy A36 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A3660": {
+   "marketing_names": [
+    "Galaxy A36 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A376": {
+   "marketing_names": [
+    "Galaxy A37 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A3760": {
+   "marketing_names": [
+    "Galaxy A37 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A405": {
+   "marketing_names": [
+    "Galaxy A40"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A415": {
+   "marketing_names": [
+    "Galaxy A41"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A426": {
+   "marketing_names": [
+    "Galaxy A42 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A4260": {
+   "marketing_names": [
+    "Galaxy A42 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A500": {
+   "marketing_names": [
+    "Galaxy A5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5000": {
+   "marketing_names": [
+    "Galaxy A5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5009": {
+   "marketing_names": [
+    "Galaxy A5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A505": {
+   "marketing_names": [
+    "Galaxy A50"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A507": {
+   "marketing_names": [
+    "Galaxy A50s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5070": {
+   "marketing_names": [
+    "Galaxy A50s"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A510": {
+   "marketing_names": [
+    "Galaxy A5 (2016)",
+    "Galaxy A5(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5100": {
+   "marketing_names": [
+    "Galaxy A5(2016)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5108": {
+   "marketing_names": [
+    "Galaxy A5(2016)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A515": {
+   "marketing_names": [
+    "Galaxy A51"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A516": {
+   "marketing_names": [
+    "Galaxy A51 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5160": {
+   "marketing_names": [
+    "Galaxy A51 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A520": {
+   "marketing_names": [
+    "Galaxy A5(2017)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A525": {
+   "marketing_names": [
+    "Galaxy A52"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A526": {
+   "marketing_names": [
+    "Galaxy A52 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5260": {
+   "marketing_names": [
+    "Galaxy A52 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A528": {
+   "marketing_names": [
+    "Galaxy A52s 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A530": {
+   "marketing_names": [
+    "Galaxy A8(2018)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A536": {
+   "marketing_names": [
+    "Galaxy A53 5G",
+    "Galaxy A53 5G UW"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5360": {
+   "marketing_names": [
+    "Galaxy A53 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A546": {
+   "marketing_names": [
+    "Galaxy A54 5G",
+    "Galaxy Quantum4"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5460": {
+   "marketing_names": [
+    "Galaxy A54 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A556": {
+   "marketing_names": [
+    "Galaxy A55 5G",
+    "Galaxy Quantum5"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5560": {
+   "marketing_names": [
+    "Galaxy A55 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A566": {
+   "marketing_names": [
+    "Galaxy A56 5G",
+    "Galaxy Quantum6"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5660": {
+   "marketing_names": [
+    "Galaxy A56 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A576": {
+   "marketing_names": [
+    "Galaxy A57 5G",
+    "Galaxy Quantum7"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A5760": {
+   "marketing_names": [
+    "Galaxy A57 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A600": {
+   "marketing_names": [
+    "Galaxy A6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A605": {
+   "marketing_names": [
+    "Galaxy A6+",
+    "Galaxy A9 Star Lite",
+    "Galaxy Jean"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A6050": {
+   "marketing_names": [
+    "Galaxy A6+",
+    "Galaxy A9 Star Lite"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A6058": {
+   "marketing_names": [
+    "Galaxy A9 Star Lite"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A606": {
+   "marketing_names": [
+    "Galaxy A60"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A6060": {
+   "marketing_names": [
+    "Galaxy A60"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A700": {
+   "marketing_names": [
+    "Galaxy A7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A7000": {
+   "marketing_names": [
+    "Galaxy A7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A7009": {
+   "marketing_names": [
+    "Galaxy A7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A705": {
+   "marketing_names": [
+    "Galaxy A70"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A7050": {
+   "marketing_names": [
+    "Galaxy A70"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A707": {
+   "marketing_names": [
+    "Galaxy A70s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A7070": {
+   "marketing_names": [
+    "Galaxy A70s"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A710": {
+   "marketing_names": [
+    "Galaxy A7(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A7100": {
+   "marketing_names": [
+    "Galaxy A7(2016)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A7108": {
+   "marketing_names": [
+    "Galaxy A7(2016)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A715": {
+   "marketing_names": [
+    "Galaxy A71"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A716": {
+   "marketing_names": [
+    "Galaxy A Quantum",
+    "Galaxy A71 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A7160": {
+   "marketing_names": [
+    "Galaxy A71 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A720": {
+   "marketing_names": [
+    "Galaxy A7(2017)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A725": {
+   "marketing_names": [
+    "Galaxy A72"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A730": {
+   "marketing_names": [
+    "Galaxy A8+(2018)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A736": {
+   "marketing_names": [
+    "Galaxy A73 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A750": {
+   "marketing_names": [
+    "Galaxy A7",
+    "Galaxy A7 (2018)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A800": {
+   "marketing_names": [
+    "Galaxy A8"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A8000": {
+   "marketing_names": [
+    "Galaxy A8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A805": {
+   "marketing_names": [
+    "Galaxy A80"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A8050": {
+   "marketing_names": [
+    "Galaxy A80"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A810": {
+   "marketing_names": [
+    "Galaxy A8(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A826": {
+   "marketing_names": [
+    "Galaxy Quantum2"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A9000": {
+   "marketing_names": [
+    "Galaxy A9(2016)",
+    "Galaxy-A9(2016)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A908": {
+   "marketing_names": [
+    "Galaxy A90 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A9080": {
+   "marketing_names": [
+    "Galaxy A90 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A910": {
+   "marketing_names": [
+    "Galaxy A9 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A9100": {
+   "marketing_names": [
+    "Galaxy A9 Pro"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A920": {
+   "marketing_names": [
+    "Galaxy A9 (2018)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-A9200": {
+   "marketing_names": [
+    "Galaxy A9 2018",
+    "Galaxy A9s"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "A"
+  },
+  "SM-C101": {
+   "marketing_names": [
+    "Galaxy S4 Zoom"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C105": {
+   "marketing_names": [
+    "Galaxy S4 Zoom"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C111": {
+   "marketing_names": [
+    "Galaxy K Zoom"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C1116": {
+   "marketing_names": [],
+   "sources": [
+    "gh:misc/early-samsung-models.md"
+   ],
+   "series": "C"
+  },
+  "SM-C115": {
+   "marketing_names": [
+    "Galaxy K Zoom"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C1158": {
+   "marketing_names": [],
+   "sources": [
+    "gh:misc/early-samsung-models.md"
+   ],
+   "series": "C"
+  },
+  "SM-C500": {
+   "marketing_names": [
+    "Galaxy C5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C5000": {
+   "marketing_names": [
+    "Galaxy C5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C5010": {
+   "marketing_names": [
+    "Galaxy C5 Pro"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C5018": {
+   "marketing_names": [
+    "Galaxy C5 Pro"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C5560": {
+   "marketing_names": [
+    "Galaxy C55 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C700": {
+   "marketing_names": [
+    "Galaxy C7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C7000": {
+   "marketing_names": [
+    "Galaxy C7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C701": {
+   "marketing_names": [
+    "Galaxy C7",
+    "Galaxy C7 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C7010": {
+   "marketing_names": [
+    "Galaxy C7 Pro"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C7018": {
+   "marketing_names": [
+    "Galaxy C7 Pro"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C710": {
+   "marketing_names": [
+    "Galaxy C8",
+    "Galaxy J7+"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C7100": {
+   "marketing_names": [
+    "Galaxy C8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C7108": {
+   "marketing_names": [
+    "Galaxy C8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C900": {
+   "marketing_names": [
+    "Galaxy C9 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C9000": {
+   "marketing_names": [
+    "Galaxy C9 Pro"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-C9008": {
+   "marketing_names": [
+    "Galaxy C9 Pro"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "C"
+  },
+  "SM-E025": {
+   "marketing_names": [
+    "Galaxy F02s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E045": {
+   "marketing_names": [
+    "Galaxy F04"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E055": {
+   "marketing_names": [
+    "Galaxy F05"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E066": {
+   "marketing_names": [
+    "Galaxy F06 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E075": {
+   "marketing_names": [
+    "Galaxy F07"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E076": {
+   "marketing_names": [
+    "Galaxy F70e 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E085": {
+   "marketing_names": [
+    "Galaxy F08"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E135": {
+   "marketing_names": [
+    "Galaxy F13"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E145": {
+   "marketing_names": [
+    "Galaxy F14"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E146": {
+   "marketing_names": [
+    "Galaxy F14 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E156": {
+   "marketing_names": [
+    "Galaxy F15 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E166": {
+   "marketing_names": [
+    "Galaxy F16 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E176": {
+   "marketing_names": [
+    "Galaxy F17 5G",
+    "Galaxy F70 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E225": {
+   "marketing_names": [
+    "Galaxy F22"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E236": {
+   "marketing_names": [
+    "Galaxy F23 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E346": {
+   "marketing_names": [
+    "Galaxy F34 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E366": {
+   "marketing_names": [
+    "Galaxy F36 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E426": {
+   "marketing_names": [
+    "Galaxy F42 5G",
+    "Galaxy Wide5"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E476": {
+   "marketing_names": [
+    "Galaxy F70 Pro 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E500": {
+   "marketing_names": [
+    "Galaxy E5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E5260": {
+   "marketing_names": [
+    "Galaxy F52 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E546": {
+   "marketing_names": [
+    "Galaxy F54 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E556": {
+   "marketing_names": [
+    "Galaxy F55 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E566": {
+   "marketing_names": [
+    "Galaxy F56 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E625": {
+   "marketing_names": [
+    "Galaxy F62"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E700": {
+   "marketing_names": [
+    "Galaxy E7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E7000": {
+   "marketing_names": [
+    "Galaxy E7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-E7009": {
+   "marketing_names": [
+    "Galaxy E7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "E"
+  },
+  "SM-F127": {
+   "marketing_names": [
+    "Galaxy F12"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F415": {
+   "marketing_names": [
+    "Galaxy F41"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F700": {
+   "marketing_names": [
+    "Galaxy Z Flip"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F7000": {
+   "marketing_names": [
+    "Galaxy Z Flip"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F707": {
+   "marketing_names": [
+    "Galaxy Z Flip 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F7070": {
+   "marketing_names": [
+    "Galaxy Z Flip 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F711": {
+   "marketing_names": [
+    "Galaxy Z Flip3 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F7110": {
+   "marketing_names": [
+    "Galaxy Z Flip3 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F721": {
+   "marketing_names": [
+    "Galaxy Z Flip4"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F7210": {
+   "marketing_names": [
+    "Galaxy Z Flip4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F731": {
+   "marketing_names": [
+    "Galaxy Z Flip5"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F7310": {
+   "marketing_names": [
+    "Galaxy Z Flip5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F741": {
+   "marketing_names": [
+    "Galaxy Z Flip6"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F7410": {
+   "marketing_names": [
+    "Galaxy Z Flip6"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F761": {
+   "marketing_names": [
+    "Galaxy Z Flip7 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F7610": {
+   "marketing_names": [
+    "Galaxy Z Flip7 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F766": {
+   "marketing_names": [
+    "Galaxy Z Flip7"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F7660": {
+   "marketing_names": [
+    "Galaxy Z Flip7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F776": {
+   "marketing_names": [
+    "Galaxy Z Flip8"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F7760": {
+   "marketing_names": [
+    "Galaxy Z Flip8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F900": {
+   "marketing_names": [
+    "Galaxy Fold"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F9000": {
+   "marketing_names": [
+    "Galaxy Fold"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F907": {
+   "marketing_names": [
+    "Galaxy Fold 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F916": {
+   "marketing_names": [
+    "Galaxy Z Fold2 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F9160": {
+   "marketing_names": [
+    "Galaxy Z Fold2 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F926": {
+   "marketing_names": [
+    "Galaxy Z Fold3 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F9260": {
+   "marketing_names": [
+    "Galaxy Z Fold3 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F936": {
+   "marketing_names": [
+    "Galaxy Z Fold4"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F9360": {
+   "marketing_names": [
+    "Galaxy Z Fold4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F946": {
+   "marketing_names": [
+    "Galaxy Z Fold5"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F9460": {
+   "marketing_names": [
+    "Galaxy Z Fold5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F956": {
+   "marketing_names": [
+    "Galaxy Z Fold6"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F9560": {
+   "marketing_names": [
+    "Galaxy Z Fold6"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F958": {
+   "marketing_names": [
+    "Galaxy Z Fold Special Edition"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F966": {
+   "marketing_names": [
+    "Galaxy Z Fold7"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F9660": {
+   "marketing_names": [
+    "Galaxy Z Fold7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F968": {
+   "marketing_names": [
+    "Galaxy Z TriFold"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F9680": {
+   "marketing_names": [
+    "Galaxy Z TriFold"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F971": {
+   "marketing_names": [
+    "Galaxy Z Fold8"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F9710": {
+   "marketing_names": [
+    "Galaxy Z Fold8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F976": {
+   "marketing_names": [
+    "Galaxy Z Fold8 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-F9760": {
+   "marketing_names": [
+    "Galaxy Z Fold8 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "F"
+  },
+  "SM-G110": {
+   "marketing_names": [
+    "Galaxy Pocket2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G130": {
+   "marketing_names": [
+    "Galaxy Young2",
+    "Galaxy Young2 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G150": {
+   "marketing_names": [
+    "Galaxy Folder"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G155": {
+   "marketing_names": [
+    "Galaxy Folder"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G160": {
+   "marketing_names": [
+    "Galaxy Folder2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G1600": {
+   "marketing_names": [
+    "SM-G1600"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G165": {
+   "marketing_names": [
+    "Galaxy Elite"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G1650": {
+   "marketing_names": [
+    "Galaxy Folder2",
+    "SM-G1650"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G310": {
+   "marketing_names": [
+    "Galaxy Ace",
+    "Galaxy Ace Style"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G313": {
+   "marketing_names": [
+    "Galaxy Ace 4",
+    "Galaxy Ace 4 Lite",
+    "Galaxy Ace4",
+    "Galaxy Ace4 Lite",
+    "Galaxy S Duos3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3139": {
+   "marketing_names": [
+    "Galaxy Ace4 Lite"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G316": {
+   "marketing_names": [
+    "Galaxy Ace4",
+    "Galaxy Ace4 Lite",
+    "Galaxy Ace4 Neo"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G318": {
+   "marketing_names": [
+    "Galaxy Ace4 Lite"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G350": {
+   "marketing_names": [
+    "Galaxy Core Plus",
+    "Galaxy Star2 Plus"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3502": {
+   "marketing_names": [
+    "Galaxy Core Plus",
+    "Galaxy Trend3"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3508": {
+   "marketing_names": [
+    "Galaxy Trend3"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3509": {
+   "marketing_names": [
+    "Galaxy Trend3"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3518": {
+   "marketing_names": [
+    "Galaxy Core LTE"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G355": {
+   "marketing_names": [
+    "Galaxy Core 2",
+    "Galaxy Core2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3556": {
+   "marketing_names": [
+    "Galaxy Core2"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3558": {
+   "marketing_names": [
+    "Galaxy Core2"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3559": {
+   "marketing_names": [
+    "Galaxy Core2"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3568": {
+   "marketing_names": [],
+   "sources": [
+    "gh:misc/early-samsung-models.md"
+   ],
+   "series": "G"
+  },
+  "SM-G357": {
+   "marketing_names": [
+    "Galaxy Ace",
+    "Galaxy Ace Style"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3586": {
+   "marketing_names": [
+    "Galaxy Core Lite"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3588": {
+   "marketing_names": [],
+   "sources": [
+    "gh:misc/early-samsung-models.md"
+   ],
+   "series": "G"
+  },
+  "SM-G3589": {
+   "marketing_names": [
+    "Galaxy Core Lite"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G360": {
+   "marketing_names": [
+    "Galaxy Core Prime",
+    "Galaxy Win2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3606": {
+   "marketing_names": [
+    "Galaxy Core Prime"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3608": {
+   "marketing_names": [
+    "Galaxy Core Prime"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3609": {
+   "marketing_names": [
+    "Galaxy Core Prime"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G361": {
+   "marketing_names": [
+    "Galaxy Core Prime"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3812": {
+   "marketing_names": [
+    "Galaxy S3 Slim",
+    "Galaxy Win Pro"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3815": {
+   "marketing_names": [
+    "Galaxy Express2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3818": {
+   "marketing_names": [
+    "Galaxy Win Pro"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3819": {
+   "marketing_names": [
+    "Galaxy Win Pro"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G3858": {
+   "marketing_names": [],
+   "sources": [
+    "gh:misc/early-samsung-models.md"
+   ],
+   "series": "G"
+  },
+  "SM-G386": {
+   "marketing_names": [
+    "Galaxy Avant",
+    "Galaxy Core",
+    "Galaxy Core LTE"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G388": {
+   "marketing_names": [
+    "Galaxy Xcover3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G389": {
+   "marketing_names": [
+    "Galaxy Xcover3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G390": {
+   "marketing_names": [
+    "Galaxy XCover4",
+    "Galaxy Xcover4"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G398": {
+   "marketing_names": [
+    "Galaxy XCover 4s"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G5108": {
+   "marketing_names": [
+    "Galaxy Core Max",
+    "Galaxy Core Max Duos"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G5109": {
+   "marketing_names": [],
+   "sources": [
+    "gh:misc/early-samsung-models.md"
+   ],
+   "series": "G"
+  },
+  "SM-G525": {
+   "marketing_names": [
+    "Galaxy XCover 5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G530": {
+   "marketing_names": [
+    "Galaxy Go Prime",
+    "Galaxy Grand Prime"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G5306": {
+   "marketing_names": [
+    "Galaxy Grand Prime"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G5308": {
+   "marketing_names": [
+    "Galaxy Grand Prime"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G5309": {
+   "marketing_names": [
+    "Galaxy Grand Prime"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G531": {
+   "marketing_names": [
+    "Galaxy Grand Prime"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G532": {
+   "marketing_names": [
+    "Galaxy Grand Prime Plus",
+    "Galaxy J2 Prime"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G550": {
+   "marketing_names": [
+    "Galaxy On5",
+    "Galaxy On5 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G5500": {
+   "marketing_names": [
+    "Galaxy On5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G5510": {
+   "marketing_names": [
+    "Galaxy On5 2016 青春版"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G5520": {
+   "marketing_names": [
+    "Galaxy On5 2016 时尚版"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G5528": {
+   "marketing_names": [
+    "Galaxy On5 2016 时尚版"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G556": {
+   "marketing_names": [
+    "Galaxy XCover7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G570": {
+   "marketing_names": [
+    "Galaxy J5 Prime"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G5700": {
+   "marketing_names": [
+    "Galaxy J5 Prime",
+    "Galaxy On5(2016)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G600": {
+   "marketing_names": [
+    "Galaxy On7",
+    "Galaxy On7 Pro",
+    "Galaxy Wide"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G6000": {
+   "marketing_names": [
+    "Galaxy On7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G610": {
+   "marketing_names": [
+    "Galaxy J7 Prime",
+    "Galaxy On Nxt",
+    "Galaxy On7(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G6100": {
+   "marketing_names": [
+    "Galaxy J7 Prime",
+    "Galaxy On7(2016)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G611": {
+   "marketing_names": [
+    "Galaxy J7 Prime2",
+    "Galaxy On7 Prime"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G615": {
+   "marketing_names": [
+    "Galaxy J7 Max",
+    "Galaxy On Max"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G6200": {
+   "marketing_names": [
+    "SM-G6200"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G710": {
+   "marketing_names": [
+    "Galaxy Grand2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G7102": {
+   "marketing_names": [
+    "Galaxy Grand2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G7105": {
+   "marketing_names": [
+    "Galaxy Grand2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G7106": {
+   "marketing_names": [
+    "Galaxy Grand2"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G7108": {
+   "marketing_names": [
+    "Galaxy Grand2"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G7109": {
+   "marketing_names": [
+    "Galaxy Grand2"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G715": {
+   "marketing_names": [
+    "Galaxy XCover Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G720": {
+   "marketing_names": [
+    "Galaxy Grand Max",
+    "Galaxy Grand-Max"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G7200": {
+   "marketing_names": [
+    "Galaxy Grand Max"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G7202": {
+   "marketing_names": [
+    "Galaxy Grand Max"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G730": {
+   "marketing_names": [
+    "Galaxy S3 Mini"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G736": {
+   "marketing_names": [
+    "Galaxy XCover6 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G750": {
+   "marketing_names": [
+    "Galaxy Mega 2",
+    "Galaxy Mega2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G7508": {
+   "marketing_names": [
+    "Galaxy Mega2"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G7509": {
+   "marketing_names": [],
+   "sources": [
+    "gh:misc/early-samsung-models.md"
+   ],
+   "series": "G"
+  },
+  "SM-G766": {
+   "marketing_names": [
+    "Galaxy XCover7 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G770": {
+   "marketing_names": [
+    "Galaxy S10 Lite"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G780": {
+   "marketing_names": [
+    "Galaxy S20 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G781": {
+   "marketing_names": [
+    "Galaxy S20 FE 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G7810": {
+   "marketing_names": [
+    "Galaxy S20 FE 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G800": {
+   "marketing_names": [
+    "Galaxy S5 Mini",
+    "Galaxy S5 mini"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G850": {
+   "marketing_names": [
+    "Galaxy Alpha"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G8508": {
+   "marketing_names": [
+    "Galaxy Alpha"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G860": {
+   "marketing_names": [
+    "Galaxy S5 K Sport"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G870": {
+   "marketing_names": [
+    "Galaxy S5 Active"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G8750": {
+   "marketing_names": [
+    "Galaxy S 轻奢版"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G885": {
+   "marketing_names": [
+    "Galaxy A8 Star"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G8850": {
+   "marketing_names": [
+    "Galaxy A8 Star",
+    "Galaxy A9 Star"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G8858": {
+   "marketing_names": [
+    "Galaxy A9 Star"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G887": {
+   "marketing_names": [
+    "Galaxy A8s",
+    "Galaxy A9 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G8870": {
+   "marketing_names": [
+    "Galaxy A8s"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G889": {
+   "marketing_names": [
+    "Galaxy XCover Field Pro",
+    "Galaxy XCover FieldPro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G890": {
+   "marketing_names": [
+    "Galaxy S6 Active"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G891": {
+   "marketing_names": [
+    "Galaxy S7 Active"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G892": {
+   "marketing_names": [
+    "Galaxy S8 Active"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G900": {
+   "marketing_names": [
+    "Galaxy S5",
+    "Galaxy S5 Dual SIM",
+    "Galaxy S5 Google Play Edition"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9006": {
+   "marketing_names": [
+    "Galaxy S5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9008": {
+   "marketing_names": [
+    "Galaxy S5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9009": {
+   "marketing_names": [
+    "Galaxy S5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G901": {
+   "marketing_names": [
+    "Galaxy S5 LTE-A"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G903": {
+   "marketing_names": [
+    "Galaxy S5 Neo"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G906": {
+   "marketing_names": [
+    "Galaxy S5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9092": {
+   "marketing_names": [],
+   "sources": [
+    "gh:misc/early-samsung-models.md"
+   ],
+   "series": "G"
+  },
+  "SM-G9098": {
+   "marketing_names": [],
+   "sources": [
+    "gh:misc/early-samsung-models.md"
+   ],
+   "series": "G"
+  },
+  "SM-G910": {
+   "marketing_names": [
+    "Galaxy Round"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9198": {
+   "marketing_names": [
+    "SM-G9198"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G920": {
+   "marketing_names": [
+    "Galaxy S6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9200": {
+   "marketing_names": [
+    "Galaxy S6"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9208": {
+   "marketing_names": [
+    "Galaxy S6"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9209": {
+   "marketing_names": [
+    "Galaxy S6"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G925": {
+   "marketing_names": [
+    "Galaxy S6 Edge",
+    "Galaxy S6 edge"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9250": {
+   "marketing_names": [
+    "Galaxy S6 Edge"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G928": {
+   "marketing_names": [
+    "Galaxy S6 Edge+",
+    "Galaxy S6 edge+"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9280": {
+   "marketing_names": [
+    "Galaxy S6 Edge+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9287": {
+   "marketing_names": [
+    "Galaxy S6 Edge+",
+    "Galaxy S6 edge+"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9298": {
+   "marketing_names": [
+    "SM-G9298"
+   ],
+   "sources": [
+    "gh:misc/early-samsung-models.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G930": {
+   "marketing_names": [
+    "Galaxy S7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9300": {
+   "marketing_names": [
+    "Galaxy S7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9308": {
+   "marketing_names": [
+    "Galaxy S7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G935": {
+   "marketing_names": [
+    "Galaxy S7 Edge",
+    "Galaxy S7 edge"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9350": {
+   "marketing_names": [
+    "Galaxy S7 edge"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G950": {
+   "marketing_names": [
+    "Galaxy S8"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9500": {
+   "marketing_names": [
+    "Galaxy S8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9508": {
+   "marketing_names": [
+    "Galaxy S8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G955": {
+   "marketing_names": [
+    "Galaxy S8+"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9550": {
+   "marketing_names": [
+    "Galaxy S8+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G960": {
+   "marketing_names": [
+    "Galaxy S9"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9600": {
+   "marketing_names": [
+    "Galaxy S9"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9608": {
+   "marketing_names": [
+    "Galaxy S9"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G965": {
+   "marketing_names": [
+    "Galaxy S9+"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9650": {
+   "marketing_names": [
+    "Galaxy S9+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G970": {
+   "marketing_names": [
+    "Galaxy S10e"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9700": {
+   "marketing_names": [
+    "Galaxy S10e"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9708": {
+   "marketing_names": [
+    "Galaxy S10e"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G973": {
+   "marketing_names": [
+    "Galaxy S10"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9730": {
+   "marketing_names": [
+    "Galaxy S10"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9738": {
+   "marketing_names": [
+    "Galaxy S10"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G975": {
+   "marketing_names": [
+    "Galaxy S10+"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9750": {
+   "marketing_names": [
+    "Galaxy S10+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9758": {
+   "marketing_names": [
+    "Galaxy S10+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G977": {
+   "marketing_names": [
+    "Galaxy S10 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G980": {
+   "marketing_names": [
+    "Galaxy S20"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G981": {
+   "marketing_names": [
+    "Galaxy S20 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9810": {
+   "marketing_names": [
+    "Galaxy S20 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G985": {
+   "marketing_names": [
+    "Galaxy S20+"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G986": {
+   "marketing_names": [
+    "Galaxy S20+ 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9860": {
+   "marketing_names": [
+    "Galaxy S20+ 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G988": {
+   "marketing_names": [
+    "Galaxy S20 Ultra 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9880": {
+   "marketing_names": [
+    "Galaxy S20 Ultra 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G990": {
+   "marketing_names": [
+    "Galaxy S21 FE 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9900": {
+   "marketing_names": [
+    "Galaxy S21 FE 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G991": {
+   "marketing_names": [
+    "Galaxy S21 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9910": {
+   "marketing_names": [
+    "Galaxy S21 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G996": {
+   "marketing_names": [
+    "Galaxy S21+ 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9960": {
+   "marketing_names": [
+    "Galaxy S21+ 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G998": {
+   "marketing_names": [
+    "Galaxy S21 Ultra 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-G9980": {
+   "marketing_names": [
+    "Galaxy S21 Ultra 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "G"
+  },
+  "SM-I610": {
+   "marketing_names": [
+    "Galaxy XR"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "I"
+  },
+  "SM-J100": {
+   "marketing_names": [
+    "Galaxy J1"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J105": {
+   "marketing_names": [
+    "Galaxy J1 Mini"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J106": {
+   "marketing_names": [
+    "Galaxy J1 Mini Prime",
+    "SM-J106F"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J110": {
+   "marketing_names": [
+    "Galaxy J1 Ace"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J111": {
+   "marketing_names": [
+    "Galaxy J1 Ace"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J120": {
+   "marketing_names": [
+    "Galaxy J1",
+    "Galaxy J1 (2016)",
+    "Galaxy J1(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J200": {
+   "marketing_names": [
+    "Galaxy J2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J210": {
+   "marketing_names": [
+    "Galaxy J2 Pro",
+    "Galaxy J2(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J250": {
+   "marketing_names": [
+    "Galaxy Grand Prime Pro",
+    "Galaxy J2",
+    "Galaxy J2 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J260": {
+   "marketing_names": [
+    "Galaxy J2",
+    "Galaxy J2 Core",
+    "Galaxy J2 Pure",
+    "SM-J260A"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J3109": {
+   "marketing_names": [
+    "Galaxy J3"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J3110": {
+   "marketing_names": [
+    "Galaxy J3 Pro"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J3119": {
+   "marketing_names": [
+    "Galaxy J3 Pro",
+    "Galaxy J3 Pro 增强版"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J320": {
+   "marketing_names": [
+    "Galaxy J3",
+    "Galaxy J3(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J321": {
+   "marketing_names": [
+    "Galaxy J3(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J326": {
+   "marketing_names": [
+    "Galaxy J3 Pop"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J327": {
+   "marketing_names": [
+    "Galaxy J3",
+    "Galaxy J3 Eclipse",
+    "Galaxy J3 Emerge",
+    "Galaxy J3 Mission",
+    "Galaxy J3 Pop",
+    "Galaxy J3 Prime"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J330": {
+   "marketing_names": [
+    "Galaxy J3 Pro",
+    "Galaxy J3(2017)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J3300": {
+   "marketing_names": [
+    "Galaxy J3"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J3308": {
+   "marketing_names": [
+    "Galaxy J3"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J336": {
+   "marketing_names": [
+    "SM-J336AZ"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J337": {
+   "marketing_names": [
+    "Galaxy J3",
+    "Galaxy J3 Achieve",
+    "Galaxy J3 Aura",
+    "Galaxy J3 Star",
+    "Galaxy J3 V",
+    "Galaxy J3(2018)",
+    "SM-J337A",
+    "SM-J337AZ"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J400": {
+   "marketing_names": [
+    "Galaxy J4"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J410": {
+   "marketing_names": [
+    "Galaxy J4 Core"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J415": {
+   "marketing_names": [
+    "Galaxy J4+"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J500": {
+   "marketing_names": [
+    "Galaxy J5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J5007": {
+   "marketing_names": [
+    "Galaxy J5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J5008": {
+   "marketing_names": [
+    "Galaxy J5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J510": {
+   "marketing_names": [
+    "Galaxy J5(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J5108": {
+   "marketing_names": [
+    "Galaxy J5(2016)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J530": {
+   "marketing_names": [
+    "Galaxy J5",
+    "Galaxy J5 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J600": {
+   "marketing_names": [
+    "Galaxy J6",
+    "Galaxy On6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J610": {
+   "marketing_names": [
+    "Galaxy J6+"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J700": {
+   "marketing_names": [
+    "Galaxy J7",
+    "Galaxy J7(2015)",
+    "Galaxy J7(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J7008": {
+   "marketing_names": [
+    "Galaxy J7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J701": {
+   "marketing_names": [
+    "Galaxy J7 Neo"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J710": {
+   "marketing_names": [
+    "Galaxy J7(2016)",
+    "Galaxy On8"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J7108": {
+   "marketing_names": [
+    "Galaxy J7(2016)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J7109": {
+   "marketing_names": [
+    "Galaxy J7(2016)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J720": {
+   "marketing_names": [
+    "Galaxy J7 Duo"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J727": {
+   "marketing_names": [
+    "Galaxy J7",
+    "Galaxy J7 Perx",
+    "Galaxy J7 Pop",
+    "Galaxy J7 Prime",
+    "Galaxy J7 V",
+    "Galaxy Wide2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J730": {
+   "marketing_names": [
+    "Galaxy J7",
+    "Galaxy J7 Pro",
+    "Galaxy J7(2017)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J737": {
+   "marketing_names": [
+    "Galaxy J7",
+    "Galaxy J7 Aura",
+    "Galaxy J7 Refine",
+    "Galaxy J7 Star",
+    "Galaxy J7 V",
+    "Galaxy Wide3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-J810": {
+   "marketing_names": [
+    "Galaxy J8",
+    "Galaxy On8"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "J"
+  },
+  "SM-L300": {
+   "marketing_names": [
+    "Galaxy Watch7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L305": {
+   "marketing_names": [
+    "Galaxy Watch7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L310": {
+   "marketing_names": [
+    "Galaxy Watch7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L315": {
+   "marketing_names": [
+    "Galaxy Watch7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L3150": {
+   "marketing_names": [
+    "Galaxy Watch7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L320": {
+   "marketing_names": [
+    "Galaxy Watch8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L325": {
+   "marketing_names": [
+    "Galaxy Watch8"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L330": {
+   "marketing_names": [
+    "Galaxy Watch8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L335": {
+   "marketing_names": [
+    "Galaxy Watch8"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L3350": {
+   "marketing_names": [
+    "Galaxy Watch8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L340": {
+   "marketing_names": [
+    "Galaxy Watch9"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L345": {
+   "marketing_names": [
+    "Galaxy Watch9"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L350": {
+   "marketing_names": [
+    "Galaxy Watch9"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L355": {
+   "marketing_names": [
+    "Galaxy Watch9"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L3550": {
+   "marketing_names": [
+    "Galaxy Watch9"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L500": {
+   "marketing_names": [
+    "Galaxy Watch8 Classic"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L505": {
+   "marketing_names": [
+    "Galaxy Watch8 Classic"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L5050": {
+   "marketing_names": [
+    "Galaxy Watch8 Classic"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L700": {
+   "marketing_names": [
+    "Galaxy Watch Ultra"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L705": {
+   "marketing_names": [
+    "Galaxy Watch Ultra"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L7050": {
+   "marketing_names": [
+    "Galaxy Watch Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L710": {
+   "marketing_names": [
+    "Galaxy Watch Ultra2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L715": {
+   "marketing_names": [
+    "Galaxy Watch Ultra2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-L7150": {
+   "marketing_names": [
+    "Galaxy Watch Ultra2"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "L"
+  },
+  "SM-M013": {
+   "marketing_names": [
+    "Galaxy M01 Core"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M015": {
+   "marketing_names": [
+    "Galaxy M01"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M017": {
+   "marketing_names": [
+    "Galaxy M01s"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M022": {
+   "marketing_names": [
+    "Galaxy M02"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M025": {
+   "marketing_names": [
+    "Galaxy M02s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M045": {
+   "marketing_names": [
+    "Galaxy M04"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M055": {
+   "marketing_names": [
+    "Galaxy M05"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M066": {
+   "marketing_names": [
+    "Galaxy M06 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M075": {
+   "marketing_names": [
+    "Galaxy M07"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M076": {
+   "marketing_names": [
+    "Galaxy M17e 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M085": {
+   "marketing_names": [
+    "Galaxy M08"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M105": {
+   "marketing_names": [
+    "Galaxy M10"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M107": {
+   "marketing_names": [
+    "Galaxy M10s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M115": {
+   "marketing_names": [
+    "Galaxy M11"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M127": {
+   "marketing_names": [
+    "Galaxy M12"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M135": {
+   "marketing_names": [
+    "Galaxy M13"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M136": {
+   "marketing_names": [
+    "Galaxy M13 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M145": {
+   "marketing_names": [
+    "Galaxy M14"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M146": {
+   "marketing_names": [
+    "Galaxy M14 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M156": {
+   "marketing_names": [
+    "Galaxy M15 5G",
+    "Galaxy Wide7"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M166": {
+   "marketing_names": [
+    "Galaxy M16 5G",
+    "Galaxy Wide8"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M176": {
+   "marketing_names": [
+    "Galaxy M17 5G",
+    "Galaxy Wide9"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M205": {
+   "marketing_names": [
+    "Galaxy M20"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M215": {
+   "marketing_names": [
+    "Galaxy M21",
+    "Galaxy M21 2021 Edition"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M225": {
+   "marketing_names": [
+    "Galaxy M22"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M236": {
+   "marketing_names": [
+    "Galaxy Buddy2",
+    "Galaxy M23 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M305": {
+   "marketing_names": [
+    "Galaxy M30"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M307": {
+   "marketing_names": [
+    "Galaxy M30s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M3070": {
+   "marketing_names": [
+    "Galaxy M30s"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M315": {
+   "marketing_names": [
+    "Galaxy M31"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M317": {
+   "marketing_names": [
+    "Galaxy M31s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M325": {
+   "marketing_names": [
+    "Galaxy M32"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M326": {
+   "marketing_names": [
+    "Galaxy M32 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M336": {
+   "marketing_names": [
+    "Galaxy Jump2",
+    "Galaxy M33 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M346": {
+   "marketing_names": [
+    "Galaxy M34 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M356": {
+   "marketing_names": [
+    "Galaxy M35 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M366": {
+   "marketing_names": [
+    "Galaxy Jump4",
+    "Galaxy M36 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M405": {
+   "marketing_names": [
+    "Galaxy M40"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M426": {
+   "marketing_names": [
+    "Galaxy M42 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M446": {
+   "marketing_names": [
+    "Galaxy Jump3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M476": {
+   "marketing_names": [
+    "Galaxy M47 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M515": {
+   "marketing_names": [
+    "Galaxy M51"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M526": {
+   "marketing_names": [
+    "Galaxy M52 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M536": {
+   "marketing_names": [
+    "Galaxy M53 5G",
+    "Galaxy Quantum3"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M546": {
+   "marketing_names": [
+    "Galaxy M54 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M556": {
+   "marketing_names": [
+    "Galaxy M55 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M558": {
+   "marketing_names": [
+    "Galaxy M55s 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M566": {
+   "marketing_names": [
+    "Galaxy M56 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-M625": {
+   "marketing_names": [
+    "Galaxy M62"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "M"
+  },
+  "SM-N750": {
+   "marketing_names": [
+    "Galaxy Note3 Neo"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N7500": {
+   "marketing_names": [
+    "Galaxy Note3 Neo"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N7502": {
+   "marketing_names": [
+    "Galaxy Note3 Neo"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N7505": {
+   "marketing_names": [
+    "Galaxy Note3 Neo"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N7506": {
+   "marketing_names": [],
+   "sources": [
+    "gh:brands/samsung_cn.md"
+   ],
+   "series": "N"
+  },
+  "SM-N7507": {
+   "marketing_names": [
+    "Galaxy Note3 Neo"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N7508": {
+   "marketing_names": [],
+   "sources": [
+    "gh:brands/samsung_cn.md"
+   ],
+   "series": "N"
+  },
+  "SM-N7509": {
+   "marketing_names": [],
+   "sources": [
+    "gh:brands/samsung_cn.md"
+   ],
+   "series": "N"
+  },
+  "SM-N770": {
+   "marketing_names": [
+    "Galaxy Note10 Lite"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N900": {
+   "marketing_names": [
+    "Galaxy Note3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9000": {
+   "marketing_names": [
+    "Galaxy Note3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9002": {
+   "marketing_names": [
+    "Galaxy Note3 Duos"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9005": {
+   "marketing_names": [
+    "Galaxy Note3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9006": {
+   "marketing_names": [
+    "Galaxy Note3"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9007": {
+   "marketing_names": [
+    "Galaxy Note3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9008": {
+   "marketing_names": [
+    "Galaxy Note3",
+    "Galaxy Note3 Duos"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9009": {
+   "marketing_names": [
+    "Galaxy Note3"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N910": {
+   "marketing_names": [
+    "Galaxy Note4"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9100": {
+   "marketing_names": [
+    "Galaxy Note4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9106": {
+   "marketing_names": [
+    "Galaxy Note4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9108": {
+   "marketing_names": [
+    "Galaxy Note4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9109": {
+   "marketing_names": [
+    "Galaxy Note4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N915": {
+   "marketing_names": [
+    "Galaxy Note Edge"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9150": {
+   "marketing_names": [
+    "Galaxy Note Edge"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N916": {
+   "marketing_names": [
+    "Galaxy Note4",
+    "Galaxy Note4 S-LTE"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N920": {
+   "marketing_names": [
+    "Galaxy Note5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9200": {
+   "marketing_names": [
+    "Galaxy Note5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9208": {
+   "marketing_names": [
+    "Galaxy Note5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N930": {
+   "marketing_names": [
+    "Galaxy Note7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9300": {
+   "marketing_names": [
+    "Galaxy Note7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N935": {
+   "marketing_names": [
+    "Galaxy Note Fan Edition"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N950": {
+   "marketing_names": [
+    "Galaxy Note8"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9500": {
+   "marketing_names": [
+    "Galaxy Note8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9508": {
+   "marketing_names": [
+    "Galaxy Note8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N960": {
+   "marketing_names": [
+    "Galaxy Note9"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9600": {
+   "marketing_names": [
+    "Galaxy Note9"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9608": {
+   "marketing_names": [],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md"
+   ],
+   "series": "N"
+  },
+  "SM-N970": {
+   "marketing_names": [
+    "Galaxy Note10"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9700": {
+   "marketing_names": [
+    "Galaxy Note10"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N971": {
+   "marketing_names": [
+    "Galaxy Note10 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N975": {
+   "marketing_names": [
+    "Galaxy Note10+"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9750": {
+   "marketing_names": [
+    "Galaxy Note10+"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N976": {
+   "marketing_names": [
+    "Galaxy Note10+ 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9760": {
+   "marketing_names": [
+    "Galaxy Note10+ 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N980": {
+   "marketing_names": [
+    "Galaxy Note20"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N981": {
+   "marketing_names": [
+    "Galaxy Note20 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9810": {
+   "marketing_names": [
+    "Galaxy Note20 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N985": {
+   "marketing_names": [
+    "Galaxy Note20 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N986": {
+   "marketing_names": [
+    "Galaxy Note20 Ultra 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-N9860": {
+   "marketing_names": [
+    "Galaxy Note20 Ultra 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "N"
+  },
+  "SM-O200": {
+   "marketing_names": [
+    "SM-O200P"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "O"
+  },
+  "SM-P200": {
+   "marketing_names": [
+    "Galaxy Tab A with S Pen"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P205": {
+   "marketing_names": [
+    "Galaxy Tab A with S Pen"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P350": {
+   "marketing_names": [
+    "Galaxy Tab A 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P355": {
+   "marketing_names": [
+    "Galaxy Tab A",
+    "Galaxy Tab A 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P550": {
+   "marketing_names": [
+    "Galaxy Tab A",
+    "Galaxy Tab A 9.7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P555": {
+   "marketing_names": [
+    "Galaxy Tab A",
+    "Galaxy Tab A 9.7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P580": {
+   "marketing_names": [
+    "Galaxy Tab A (2016) with S Pen",
+    "Galaxy TabA Plus10.1"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P583": {
+   "marketing_names": [
+    "Galaxy Tab A (2016) with S Pen"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P585": {
+   "marketing_names": [
+    "Galaxy Tab A (2016) with S Pen"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P587": {
+   "marketing_names": [
+    "Galaxy Tab A (2016) with S Pen"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P588": {
+   "marketing_names": [
+    "Galaxy Tab A (2016) with S Pen"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P600": {
+   "marketing_names": [
+    "Galaxy Note 10.1 2014 Edition"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P601": {
+   "marketing_names": [
+    "Galaxy Note 10.1",
+    "Galaxy Note 10.1 2014 Edition"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P602": {
+   "marketing_names": [
+    "Galaxy Note 10.1"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P605": {
+   "marketing_names": [
+    "Galaxy Note 10.1",
+    "Galaxy Note 10.1 2014 Edition"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P607": {
+   "marketing_names": [
+    "Galaxy Note 10.1 2014 Edition"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P610": {
+   "marketing_names": [
+    "Galaxy Tab S6 Lite"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P613": {
+   "marketing_names": [
+    "Galaxy Tab S6 Lite"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P615": {
+   "marketing_names": [
+    "Galaxy Tab S6 Lite"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P617": {
+   "marketing_names": [
+    "Galaxy Tab S6 Lite"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P619": {
+   "marketing_names": [
+    "Galaxy Tab S6 Lite"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P620": {
+   "marketing_names": [
+    "Galaxy Tab S6 Lite"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P625": {
+   "marketing_names": [
+    "Galaxy Tab S6 Lite"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P900": {
+   "marketing_names": [
+    "Galaxy Note Pro",
+    "Galaxy Note Pro 12.2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P901": {
+   "marketing_names": [
+    "Galaxy Note Pro 12.2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P905": {
+   "marketing_names": [
+    "Galaxy Note Pro 12.2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-P907": {
+   "marketing_names": [
+    "Galaxy Note Pro 12.2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "P"
+  },
+  "SM-R860": {
+   "marketing_names": [
+    "Galaxy Watch4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R861": {
+   "marketing_names": [
+    "Galaxy Watch FE"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R865": {
+   "marketing_names": [
+    "Galaxy Watch4"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R866": {
+   "marketing_names": [
+    "Galaxy Watch FE"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R870": {
+   "marketing_names": [
+    "Galaxy Watch4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R875": {
+   "marketing_names": [
+    "Galaxy Watch4"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R880": {
+   "marketing_names": [
+    "Galaxy Watch4 Classic"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R885": {
+   "marketing_names": [
+    "Galaxy Watch4 Classic"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R890": {
+   "marketing_names": [
+    "Galaxy Watch4 Classic"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R895": {
+   "marketing_names": [
+    "Galaxy Watch4 Classic"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R8950": {
+   "marketing_names": [
+    "Galaxy Watch4 Classic"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R900": {
+   "marketing_names": [
+    "Galaxy Watch5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R905": {
+   "marketing_names": [
+    "Galaxy Watch5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R910": {
+   "marketing_names": [
+    "Galaxy Watch5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R915": {
+   "marketing_names": [
+    "Galaxy Watch5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R9150": {
+   "marketing_names": [
+    "Galaxy Watch5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R920": {
+   "marketing_names": [
+    "Galaxy Watch5 Pro"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R925": {
+   "marketing_names": [
+    "Galaxy Watch5 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R930": {
+   "marketing_names": [
+    "Galaxy Watch6"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R935": {
+   "marketing_names": [
+    "Galaxy Watch6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R940": {
+   "marketing_names": [
+    "Galaxy Watch6"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R945": {
+   "marketing_names": [
+    "Galaxy Watch6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R9450": {
+   "marketing_names": [
+    "Galaxy Watch6"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R950": {
+   "marketing_names": [
+    "Galaxy Watch6 Classic"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R955": {
+   "marketing_names": [
+    "Galaxy Watch6 Classic"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R960": {
+   "marketing_names": [
+    "Galaxy Watch6 Classic"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R965": {
+   "marketing_names": [
+    "Galaxy Watch6 Classic"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-R9650": {
+   "marketing_names": [
+    "Galaxy Watch6 Classic"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "R"
+  },
+  "SM-S102": {
+   "marketing_names": [
+    "Galaxy A10e"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S111": {
+   "marketing_names": [
+    "Galaxy A01"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S115": {
+   "marketing_names": [
+    "Galaxy A11"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S120": {
+   "marketing_names": [
+    "Galaxy J1"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S124": {
+   "marketing_names": [
+    "Galaxy A02s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S127": {
+   "marketing_names": [
+    "Galaxy A12"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S134": {
+   "marketing_names": [
+    "Galaxy A03s"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S135": {
+   "marketing_names": [
+    "Galaxy A03s"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S136": {
+   "marketing_names": [
+    "Galaxy A13 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S146": {
+   "marketing_names": [
+    "Galaxy A14 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S156": {
+   "marketing_names": [
+    "Galaxy A15 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S166": {
+   "marketing_names": [
+    "Galaxy A16 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S176": {
+   "marketing_names": [
+    "Galaxy A17 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S205": {
+   "marketing_names": [
+    "Galaxy A20"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S215": {
+   "marketing_names": [
+    "Galaxy A21"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S236": {
+   "marketing_names": [
+    "Galaxy A23 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S237": {
+   "marketing_names": [
+    "Galaxy A23 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S256": {
+   "marketing_names": [
+    "Galaxy A25 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S260": {
+   "marketing_names": [
+    "Galaxy J2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S266": {
+   "marketing_names": [
+    "Galaxy A26 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S276": {
+   "marketing_names": [
+    "Galaxy A27 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S320": {
+   "marketing_names": [
+    "Galaxy J3(2016)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S326": {
+   "marketing_names": [
+    "Galaxy A32 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S327": {
+   "marketing_names": [
+    "Galaxy J3 Pop"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S337": {
+   "marketing_names": [
+    "Galaxy J3 Pop"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S356": {
+   "marketing_names": [
+    "Galaxy A35 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S357": {
+   "marketing_names": [
+    "Galaxy J3 Orbit"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S366": {
+   "marketing_names": [
+    "Galaxy A36 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S367": {
+   "marketing_names": [
+    "Galaxy J3 Orbit"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S376": {
+   "marketing_names": [
+    "Galaxy A37 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S426": {
+   "marketing_names": [
+    "Galaxy A42 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S506": {
+   "marketing_names": [
+    "Galaxy A50"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S515": {
+   "marketing_names": [
+    "Galaxy A51"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S536": {
+   "marketing_names": [
+    "Galaxy A53 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S546": {
+   "marketing_names": [
+    "Galaxy A54 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S550": {
+   "marketing_names": [
+    "Galaxy On5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S711": {
+   "marketing_names": [
+    "Galaxy S23 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S7110": {
+   "marketing_names": [
+    "Galaxy S23 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S721": {
+   "marketing_names": [
+    "Galaxy S24 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S7210": {
+   "marketing_names": [
+    "Galaxy S24 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S727": {
+   "marketing_names": [
+    "Galaxy J7 Pop"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S731": {
+   "marketing_names": [
+    "Galaxy S25 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S737": {
+   "marketing_names": [
+    "Galaxy J7 Sky Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S741": {
+   "marketing_names": [
+    "Galaxy S26 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S757": {
+   "marketing_names": [
+    "Galaxy J7 Crown"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S765": {
+   "marketing_names": [
+    "Galaxy Ace Style"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S766": {
+   "marketing_names": [
+    "Galaxy Ace Style"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S767": {
+   "marketing_names": [
+    "Galaxy J7 Crown"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S777": {
+   "marketing_names": [
+    "Galaxy J1"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S820": {
+   "marketing_names": [
+    "Galaxy Core Prime"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S901": {
+   "marketing_names": [
+    "Galaxy S22"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9010": {
+   "marketing_names": [
+    "Galaxy S22"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S903": {
+   "marketing_names": [
+    "Galaxy S5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S906": {
+   "marketing_names": [
+    "Galaxy S22+",
+    "Galaxy S6"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9060": {
+   "marketing_names": [
+    "Galaxy S22+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S907": {
+   "marketing_names": [
+    "Galaxy S6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S908": {
+   "marketing_names": [
+    "Galaxy S22 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9080": {
+   "marketing_names": [
+    "Galaxy S22 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S911": {
+   "marketing_names": [
+    "Galaxy S23"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9110": {
+   "marketing_names": [
+    "Galaxy S23"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S916": {
+   "marketing_names": [
+    "Galaxy S23+"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9160": {
+   "marketing_names": [
+    "Galaxy S23+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S918": {
+   "marketing_names": [
+    "Galaxy S23 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9180": {
+   "marketing_names": [
+    "Galaxy S23 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S920": {
+   "marketing_names": [
+    "Galaxy Grand Prime"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S921": {
+   "marketing_names": [
+    "Galaxy S24"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9210": {
+   "marketing_names": [
+    "Galaxy S24"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S926": {
+   "marketing_names": [
+    "Galaxy S24+"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9260": {
+   "marketing_names": [
+    "Galaxy S24+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S928": {
+   "marketing_names": [
+    "Galaxy S24 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9280": {
+   "marketing_names": [
+    "Galaxy S24 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S931": {
+   "marketing_names": [
+    "Galaxy S25"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9310": {
+   "marketing_names": [
+    "Galaxy S25"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S936": {
+   "marketing_names": [
+    "Galaxy S25+"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9360": {
+   "marketing_names": [
+    "Galaxy S25+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S937": {
+   "marketing_names": [
+    "Galaxy S25 Edge"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9370": {
+   "marketing_names": [
+    "Galaxy S25 Edge"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S938": {
+   "marketing_names": [
+    "Galaxy S25 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9380": {
+   "marketing_names": [
+    "Galaxy S25 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S942": {
+   "marketing_names": [
+    "Galaxy S26"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9420": {
+   "marketing_names": [
+    "Galaxy S26"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S947": {
+   "marketing_names": [
+    "Galaxy S26+"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9470": {
+   "marketing_names": [
+    "Galaxy S26+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S948": {
+   "marketing_names": [
+    "Galaxy S26 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S9480": {
+   "marketing_names": [
+    "Galaxy S26 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "gh:brands/samsung_global_en.md",
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S975": {
+   "marketing_names": [
+    "Galaxy S4"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-S978": {
+   "marketing_names": [
+    "Galaxy E5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "S"
+  },
+  "SM-T110": {
+   "marketing_names": [
+    "Galaxy Tab3 Lite"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T111": {
+   "marketing_names": [
+    "Galaxy Tab3 Lite"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T113": {
+   "marketing_names": [
+    "Galaxy Tab3 Lite 7.0",
+    "Galaxy Tab3V 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T116": {
+   "marketing_names": [
+    "Galaxy TAB3 Lite",
+    "Galaxy Tab 3 Lite",
+    "Galaxy Tab 3V 7.0",
+    "Galaxy Tab Plus 7.0",
+    "Galaxy Tab3 Lite 7.0",
+    "Galaxy Tab3 VE 7.0",
+    "Galaxy Tab3V 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T210": {
+   "marketing_names": [
+    "Galaxy Tab3 7.0",
+    "Galaxy Tab3 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T2105": {
+   "marketing_names": [
+    "Galaxy Tab3 Kids"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T211": {
+   "marketing_names": [
+    "Galaxy Tab3 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T212": {
+   "marketing_names": [
+    "Galaxy Tab3 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T215": {
+   "marketing_names": [
+    "Galaxy Tab3 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T217": {
+   "marketing_names": [
+    "Galaxy Tab3 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T220": {
+   "marketing_names": [
+    "Galaxy Tab A7 Lite"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T225": {
+   "marketing_names": [
+    "Galaxy Tab A7 Lite"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T227": {
+   "marketing_names": [
+    "Galaxy Tab A7 Lite"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T230": {
+   "marketing_names": [
+    "Galaxy Tab4 7",
+    "Galaxy Tab4 7.0",
+    "SM-T230NZ"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T231": {
+   "marketing_names": [
+    "Galaxy Tab4 7.0"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T232": {
+   "marketing_names": [
+    "Galaxy Tab4 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T235": {
+   "marketing_names": [
+    "Galaxy Tab4 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T237": {
+   "marketing_names": [
+    "Galaxy Tab4 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T239": {
+   "marketing_names": [
+    "Galaxy Tab4 7.0"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T2397": {
+   "marketing_names": [
+    "Galaxy Tab4 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T2519": {
+   "marketing_names": [
+    "Galaxy Tab Q"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T255": {
+   "marketing_names": [
+    "Galaxy W"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T270": {
+   "marketing_names": [
+    "SM-T270"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T280": {
+   "marketing_names": [
+    "Galaxy Tab A 7.0",
+    "Galaxy Tab A6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T285": {
+   "marketing_names": [
+    "Galaxy Tab A 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T287": {
+   "marketing_names": [
+    "Galaxy Tab A 7.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T290": {
+   "marketing_names": [
+    "Galaxy Tab A (8.0\", 2019)",
+    "Galaxy Tab A Kids Edition"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T295": {
+   "marketing_names": [
+    "Galaxy Tab A (8.0\", 2019)",
+    "Galaxy Tab A (8.0\",2019)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T297": {
+   "marketing_names": [
+    "Galaxy Tab A (8.0\", 2019)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T307": {
+   "marketing_names": [
+    "Galaxy Tab A (8.4\", 2020)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T310": {
+   "marketing_names": [
+    "Galaxy Tab3",
+    "Galaxy Tab3 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T311": {
+   "marketing_names": [
+    "Galaxy Tab3 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T312": {
+   "marketing_names": [
+    "Galaxy Tab3 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T315": {
+   "marketing_names": [
+    "Galaxy Tab3 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T320": {
+   "marketing_names": [
+    "Galaxy Tab Pro 8.4",
+    "Galaxy Tap Pro 8.4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T321": {
+   "marketing_names": [],
+   "sources": [
+    "gh:brands/samsung_cn.md"
+   ],
+   "series": "T"
+  },
+  "SM-T325": {
+   "marketing_names": [
+    "Galaxy Tab Pro 8.4"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T330": {
+   "marketing_names": [
+    "Galaxy Tab 4 8.0",
+    "Galaxy Tab4 8.0"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T331": {
+   "marketing_names": [
+    "Galaxy Tab4 8.0"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T335": {
+   "marketing_names": [
+    "Galaxy Tab4 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T337": {
+   "marketing_names": [
+    "Galaxy Tab4 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T350": {
+   "marketing_names": [
+    "Galaxy Tab A 8.0"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T355": {
+   "marketing_names": [
+    "Galaxy Tab A",
+    "Galaxy Tab A 8.0"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T357": {
+   "marketing_names": [
+    "Galaxy Tab A 8.0",
+    "Galaxy Tab A S 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T360": {
+   "marketing_names": [
+    "Galaxy Tab4 Active"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T365": {
+   "marketing_names": [
+    "Galaxy Tab Active",
+    "Galaxy Tab4 Active"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T375": {
+   "marketing_names": [
+    "Galaxy Tab E 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T377": {
+   "marketing_names": [
+    "Galaxy Tab E 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T3777": {
+   "marketing_names": [
+    "Galaxy Tab E 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T378": {
+   "marketing_names": [
+    "Galaxy Tab E8.0",
+    "Galaxy TabE 8.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T380": {
+   "marketing_names": [
+    "Galaxy Tab A (2017)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T385": {
+   "marketing_names": [
+    "Galaxy Tab A (2017)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T387": {
+   "marketing_names": [
+    "Galaxy Tab A",
+    "Galaxy Tab A 8",
+    "Galaxy Tab A 8.0",
+    "SM-T387VK"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T390": {
+   "marketing_names": [
+    "Galaxy Tab Active2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T395": {
+   "marketing_names": [
+    "Galaxy Tab Active2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T397": {
+   "marketing_names": [
+    "Galaxy TAB Active2",
+    "Galaxy Tab Active2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T500": {
+   "marketing_names": [
+    "Galaxy Tab A7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T503": {
+   "marketing_names": [
+    "Galaxy Tab A7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T505": {
+   "marketing_names": [
+    "Galaxy Tab A7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T507": {
+   "marketing_names": [
+    "Galaxy Tab A7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T509": {
+   "marketing_names": [
+    "Galaxy Tab A7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T510": {
+   "marketing_names": [
+    "Galaxy Tab A"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T515": {
+   "marketing_names": [
+    "Galaxy Tab A"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T517": {
+   "marketing_names": [
+    "Galaxy Tab A"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T520": {
+   "marketing_names": [
+    "Galaxy Tab Pro 10.1",
+    "Galaxy Tab Pro 10.1 Chef Collection"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T525": {
+   "marketing_names": [
+    "Galaxy Tab Pro 10.1",
+    "Galaxy Tap Pro 10.1"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T530": {
+   "marketing_names": [
+    "Galaxy Tab4",
+    "Galaxy Tab4 10.1",
+    "Galaxy Tab4 Nook 10.1"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T531": {
+   "marketing_names": [
+    "Galaxy Tab4 10.0"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T533": {
+   "marketing_names": [
+    "Galaxy Tab4 10.1"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T535": {
+   "marketing_names": [
+    "Galaxy Tab4 10.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T536": {
+   "marketing_names": [
+    "Galaxy Tab4 10.1"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T537": {
+   "marketing_names": [
+    "Galaxy Tab4 10.0"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T540": {
+   "marketing_names": [
+    "Galaxy Tab Active Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T545": {
+   "marketing_names": [
+    "Galaxy Tab Active Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T547": {
+   "marketing_names": [
+    "Galaxy Tab Active Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T550": {
+   "marketing_names": [
+    "Galaxy Tab A",
+    "Galaxy Tab A 9.7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T555": {
+   "marketing_names": [
+    "Galaxy Tab A",
+    "Galaxy Tab A 9.7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T560": {
+   "marketing_names": [
+    "Galaxy Tab E",
+    "Galaxy Tab E 9.6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T561": {
+   "marketing_names": [
+    "Galaxy Tab E",
+    "Galaxy Tab E 9.6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T562": {
+   "marketing_names": [
+    "Galaxy Tab E 9.6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T567": {
+   "marketing_names": [
+    "Galaxy Tab E 9.6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T575": {
+   "marketing_names": [
+    "Galaxy Tab Active3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T577": {
+   "marketing_names": [
+    "Galaxy Tab Active3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T580": {
+   "marketing_names": [
+    "Galaxy Tab A (2016)",
+    "Galaxy Tab A 10.1"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T583": {
+   "marketing_names": [
+    "Galaxy Tab Advanced2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T585": {
+   "marketing_names": [
+    "Galaxy Tab A (2016)",
+    "Galaxy Tab A 10.1"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T587": {
+   "marketing_names": [
+    "Galaxy Tab A",
+    "Galaxy Tab A 10.1"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T590": {
+   "marketing_names": [
+    "Galaxy Tab A (2018, 10.5)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T595": {
+   "marketing_names": [
+    "Galaxy Tab A (2018, 10.5)"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T597": {
+   "marketing_names": [
+    "Galaxy Tab A (10.5\")",
+    "Galaxy Tab A (10.5)",
+    "Galaxy Tab A (2018, 10.5)"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T630": {
+   "marketing_names": [
+    "Galaxy Tab Active4 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T636": {
+   "marketing_names": [
+    "Galaxy Tab Active4 Pro 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T638": {
+   "marketing_names": [
+    "Galaxy Tab Active4 Pro 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T670": {
+   "marketing_names": [
+    "Galaxy View"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T677": {
+   "marketing_names": [
+    "Galaxy View",
+    "Galaxy view"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T700": {
+   "marketing_names": [
+    "Galaxy Tab S 8.4",
+    "Galaxy TabS 8.4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T705": {
+   "marketing_names": [
+    "Galaxy Tab S 8.4",
+    "Galaxy TabS 8.4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T707": {
+   "marketing_names": [
+    "Galaxy Tab S 8.4",
+    "Galaxy TabS 8.4"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T710": {
+   "marketing_names": [
+    "Galaxy Tab S2",
+    "Galaxy Tab S2 8.0"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T713": {
+   "marketing_names": [
+    "Galaxy Tab S2",
+    "Galaxy Tab S2 8.0"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T715": {
+   "marketing_names": [
+    "Galaxy Tab S2",
+    "Galaxy Tab S2 8.0"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T719": {
+   "marketing_names": [
+    "Galaxy Tab S2"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T720": {
+   "marketing_names": [
+    "Galaxy Tab S5e"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T725": {
+   "marketing_names": [
+    "Galaxy Tab S5e"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T727": {
+   "marketing_names": [
+    "Galaxy Tab S5e"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T730": {
+   "marketing_names": [
+    "Galaxy Tab S7 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T733": {
+   "marketing_names": [
+    "Galaxy Tab S7 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T735": {
+   "marketing_names": [
+    "Galaxy Tab S7 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T736": {
+   "marketing_names": [
+    "Galaxy Tab S7 FE 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T737": {
+   "marketing_names": [
+    "Galaxy Tab S7 FE"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T738": {
+   "marketing_names": [
+    "Galaxy Tab S7 FE 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T800": {
+   "marketing_names": [
+    "Galaxy Tab S 10.5",
+    "Galaxy TabS 10.5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T805": {
+   "marketing_names": [
+    "Galaxy TabS 10.5"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T807": {
+   "marketing_names": [
+    "Galaxy TabS 10.5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T810": {
+   "marketing_names": [
+    "Galaxy Tab S2",
+    "Galaxy Tab S2 9.7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T813": {
+   "marketing_names": [
+    "Galaxy Tab S2",
+    "Galaxy Tab S2 9.7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T815": {
+   "marketing_names": [
+    "Galaxy Tab S2",
+    "Galaxy Tab S2 9.7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T817": {
+   "marketing_names": [
+    "Galaxy Tab S2 9.7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T818": {
+   "marketing_names": [
+    "Galaxy Tab S2 9.7",
+    "Galaxy TabS2 9.7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T819": {
+   "marketing_names": [
+    "Galaxy Tab S2"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T820": {
+   "marketing_names": [
+    "Galaxy Tab S3"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T825": {
+   "marketing_names": [
+    "Galaxy Tab S3",
+    "Galaxy TabS3"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T827": {
+   "marketing_names": [
+    "Galaxy Tab S3"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T830": {
+   "marketing_names": [
+    "Galaxy Tab S4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T835": {
+   "marketing_names": [
+    "Galaxy Tab S4"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T837": {
+   "marketing_names": [
+    "Galaxy Tab S4"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T860": {
+   "marketing_names": [
+    "Galaxy Tab S6"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T865": {
+   "marketing_names": [
+    "Galaxy Tab S6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T866": {
+   "marketing_names": [
+    "Galaxy Tab S6 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T867": {
+   "marketing_names": [
+    "Galaxy Tab S6"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T870": {
+   "marketing_names": [
+    "Galaxy Tab S7"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T875": {
+   "marketing_names": [
+    "Galaxy Tab S7"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T878": {
+   "marketing_names": [
+    "Galaxy Tab S7 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T900": {
+   "marketing_names": [
+    "Galaxy Tab Pro 12.2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T905": {
+   "marketing_names": [
+    "Galaxy Tab Pro 12.2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T927": {
+   "marketing_names": [
+    "Galaxy View2"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T970": {
+   "marketing_names": [
+    "Galaxy Tab S7+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T975": {
+   "marketing_names": [
+    "Galaxy Tab S7+"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T976": {
+   "marketing_names": [
+    "Galaxy Tab S7+ 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-T978": {
+   "marketing_names": [
+    "Galaxy Tab S7+ 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "T"
+  },
+  "SM-W2014": {
+   "marketing_names": [
+    "SM-W2014"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W2015": {
+   "marketing_names": [
+    "Galaxy Golden 2"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W2016": {
+   "marketing_names": [
+    "SM-W2016"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W2017": {
+   "marketing_names": [
+    "SM-W2017"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W2018": {
+   "marketing_names": [
+    "SM-W2018",
+    "SM-W2018X"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W2019": {
+   "marketing_names": [],
+   "sources": [
+    "gh:brands/samsung_cn.md"
+   ],
+   "series": "W"
+  },
+  "SM-W2020": {
+   "marketing_names": [
+    "SM-W2020"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W2021": {
+   "marketing_names": [
+    "SM-W2021"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W2022": {
+   "marketing_names": [
+    "SM-W2022"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W700": {
+   "marketing_names": [],
+   "sources": [
+    "gh:brands/samsung_cn.md"
+   ],
+   "series": "W"
+  },
+  "SM-W7023": {
+   "marketing_names": [
+    "SM-W7023"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W7024": {
+   "marketing_names": [
+    "SM-W7024"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W7025": {
+   "marketing_names": [
+    "SM-W7025"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W9023": {
+   "marketing_names": [
+    "SM-W9023"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W9024": {
+   "marketing_names": [
+    "SM-W9024"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W9025": {
+   "marketing_names": [
+    "SM-W9025"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W9026": {
+   "marketing_names": [
+    "SM-W9026"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-W9027": {
+   "marketing_names": [
+    "SM-W9027"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "W"
+  },
+  "SM-X110": {
+   "marketing_names": [
+    "Galaxy Tab A9"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X115": {
+   "marketing_names": [
+    "Galaxy Tab A9"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X117": {
+   "marketing_names": [
+    "Galaxy Tab A9"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X130": {
+   "marketing_names": [
+    "Galaxy Tab A11"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X133": {
+   "marketing_names": [
+    "Galaxy Tab A11"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X135": {
+   "marketing_names": [
+    "Galaxy Tab A11"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X200": {
+   "marketing_names": [
+    "Galaxy Tab A8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X205": {
+   "marketing_names": [
+    "Galaxy Tab A8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X207": {
+   "marketing_names": [
+    "Galaxy Tab A8"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X210": {
+   "marketing_names": [
+    "Galaxy Tab A9+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X216": {
+   "marketing_names": [
+    "Galaxy Tab A9+ 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X218": {
+   "marketing_names": [
+    "Galaxy Tab A9+ 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X230": {
+   "marketing_names": [
+    "Galaxy Tab A11+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X236": {
+   "marketing_names": [
+    "Galaxy Tab A11+ 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X238": {
+   "marketing_names": [
+    "Galaxy Tab A11+ 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X300": {
+   "marketing_names": [
+    "Galaxy Tab Active5"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X306": {
+   "marketing_names": [
+    "Galaxy Tab Active5 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X308": {
+   "marketing_names": [
+    "Galaxy Tab Active5 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X350": {
+   "marketing_names": [
+    "Galaxy Tab Active5 Pro"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X356": {
+   "marketing_names": [
+    "Galaxy Tab Active5 Pro 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X358": {
+   "marketing_names": [
+    "Galaxy Tab Active5 Pro 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X400": {
+   "marketing_names": [
+    "Galaxy Tab S10 Lite"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X406": {
+   "marketing_names": [
+    "Galaxy Tab S10 Lite 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X510": {
+   "marketing_names": [
+    "Galaxy Tab S9 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X516": {
+   "marketing_names": [
+    "Galaxy Tab S9 FE 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X518": {
+   "marketing_names": [
+    "Galaxy Tab S9 FE 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X520": {
+   "marketing_names": [
+    "Galaxy Tab S10 FE"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X526": {
+   "marketing_names": [
+    "Galaxy Tab S10 FE 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X528": {
+   "marketing_names": [
+    "Galaxy Tab S10 FE 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X610": {
+   "marketing_names": [
+    "Galaxy Tab S9 FE+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X616": {
+   "marketing_names": [
+    "Galaxy Tab S9 FE+ 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X620": {
+   "marketing_names": [
+    "Galaxy Tab S10 FE+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X626": {
+   "marketing_names": [
+    "Galaxy Tab S10 FE+ 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X700": {
+   "marketing_names": [
+    "Galaxy Tab S8"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X706": {
+   "marketing_names": [
+    "Galaxy Tab S8 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X710": {
+   "marketing_names": [
+    "Galaxy Tab S9"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X716": {
+   "marketing_names": [
+    "Galaxy Tab S9 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X730": {
+   "marketing_names": [
+    "Galaxy Tab S11"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X736": {
+   "marketing_names": [
+    "Galaxy Tab S11 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X800": {
+   "marketing_names": [
+    "Galaxy Tab S8+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X806": {
+   "marketing_names": [
+    "Galaxy Tab S8+ 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X808": {
+   "marketing_names": [
+    "Galaxy Tab S8+ 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X810": {
+   "marketing_names": [
+    "Galaxy Tab S9+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X816": {
+   "marketing_names": [
+    "Galaxy Tab S9+ 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X818": {
+   "marketing_names": [
+    "Galaxy Tab S9+ 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X820": {
+   "marketing_names": [
+    "Galaxy Tab S10+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X826": {
+   "marketing_names": [
+    "Galaxy Tab S10+ 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X828": {
+   "marketing_names": [
+    "Galaxy Tab S10+ 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X840": {
+   "marketing_names": [
+    "Galaxy Tab S12+"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X846": {
+   "marketing_names": [
+    "Galaxy Tab S12+ 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X848": {
+   "marketing_names": [
+    "Galaxy Tab S12+ 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X900": {
+   "marketing_names": [
+    "Galaxy Tab S8 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X906": {
+   "marketing_names": [
+    "Galaxy Tab S8 Ultra 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X910": {
+   "marketing_names": [
+    "Galaxy Tab S9 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X916": {
+   "marketing_names": [
+    "Galaxy Tab S9 Ultra 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X920": {
+   "marketing_names": [
+    "Galaxy Tab S10 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X926": {
+   "marketing_names": [
+    "Galaxy Tab S10 Ultra 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X930": {
+   "marketing_names": [
+    "Galaxy Tab S11 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X936": {
+   "marketing_names": [
+    "Galaxy Tab S11 Ultra 5G"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X940": {
+   "marketing_names": [
+    "Galaxy Tab S12 Ultra"
+   ],
+   "sources": [
+    "gh:brands/samsung_cn.md",
+    "play_public_csv"
+   ],
+   "series": "X"
+  },
+  "SM-X946": {
+   "marketing_names": [
+    "Galaxy Tab S12 Ultra 5G"
+   ],
+   "sources": [
+    "play_public_csv"
+   ],
+   "series": "X"
+  }
+ }
+}

@@ -1,0 +1,2777 @@
+{
+ "tasks": {},
+ "01_seed": {
+  "seed_models": {
+   "done_at": "2026-12-07T03:11:24Z",
+   "result": 936
+  }
+ },
+ "02_harvest": {
+  "sitemap:us": {
+   "done_at": "2026-12-07T03:29:57Z",
+   "result": {
+    "new_skus": 116,
+    "new_pairs": 73,
+    "pdp_urls": 120,
+    "locs": 994
+   }
+  },
+  "sitemap:uk": {
+   "done_at": "2026-12-07T03:29:59Z",
+   "result": {
+    "new_skus": 201,
+    "new_pairs": 84,
+    "pdp_urls": 201,
+    "locs": 1141
+   }
+  },
+  "sitemap:de": {
+   "done_at": "2026-12-07T03:30:01Z",
+   "result": {
+    "new_skus": 296,
+    "new_pairs": 40,
+    "pdp_urls": 296,
+    "locs": 1574
+   }
+  },
+  "sitemap:it": {
+   "done_at": "2026-12-07T03:30:03Z",
+   "result": {
+    "new_skus": 671,
+    "new_pairs": 239,
+    "pdp_urls": 676,
+    "locs": 2518
+   }
+  },
+  "sitemap:fr": {
+   "done_at": "2026-12-07T03:30:06Z",
+   "result": {
+    "new_skus": 233,
+    "new_pairs": 13,
+    "pdp_urls": 233,
+    "locs": 1512
+   }
+  },
+  "sitemap:es": {
+   "done_at": "2026-12-07T03:30:08Z",
+   "result": {
+    "new_skus": 541,
+    "new_pairs": 20,
+    "pdp_urls": 552,
+    "locs": 1936
+   }
+  },
+  "sitemap:nl": {
+   "done_at": "2026-12-07T03:30:11Z",
+   "result": {
+    "new_skus": 229,
+    "new_pairs": 12,
+    "pdp_urls": 229,
+    "locs": 795
+   }
+  },
+  "sitemap:pl": {
+   "done_at": "2026-12-07T03:30:13Z",
+   "result": {
+    "new_skus": 304,
+    "new_pairs": 1,
+    "pdp_urls": 304,
+    "locs": 1132
+   }
+  },
+  "sitemap:jp": {
+   "done_at": "2026-12-07T03:30:20Z",
+   "result": {
+    "new_skus": 235,
+    "new_pairs": 15,
+    "pdp_urls": 235,
+    "locs": 971
+   }
+  },
+  "sitemap:in": {
+   "done_at": "2026-12-07T03:30:22Z",
+   "result": {
+    "new_skus": 541,
+    "new_pairs": 96,
+    "pdp_urls": 541,
+    "locs": 1502
+   }
+  },
+  "sitemap:au": {
+   "done_at": "2026-12-07T03:30:25Z",
+   "result": {
+    "new_skus": 355,
+    "new_pairs": 6,
+    "pdp_urls": 355,
+    "locs": 1826
+   }
+  },
+  "sitemap:br": {
+   "done_at": "2026-12-07T03:30:27Z",
+   "result": {
+    "new_skus": 325,
+    "new_pairs": 10,
+    "pdp_urls": 325,
+    "locs": 1208
+   }
+  },
+  "sitemap:ca": {
+   "done_at": "2026-12-07T03:30:29Z",
+   "result": {
+    "new_skus": 158,
+    "new_pairs": 4,
+    "pdp_urls": 158,
+    "locs": 765
+   }
+  },
+  "sitemap:sg": {
+   "done_at": "2026-12-07T03:30:31Z",
+   "result": {
+    "new_skus": 165,
+    "new_pairs": 0,
+    "pdp_urls": 165,
+    "locs": 1532
+   }
+  },
+  "sitemap:my": {
+   "done_at": "2026-12-07T03:30:38Z",
+   "result": {
+    "new_skus": 170,
+    "new_pairs": 1,
+    "pdp_urls": 170,
+    "locs": 852
+   }
+  },
+  "sitemap:id": {
+   "done_at": "2026-12-07T03:30:41Z",
+   "result": {
+    "new_skus": 640,
+    "new_pairs": 49,
+    "pdp_urls": 655,
+    "locs": 2162
+   }
+  },
+  "sitemap:ae": {
+   "done_at": "2026-12-07T03:30:43Z",
+   "result": {
+    "new_skus": 844,
+    "new_pairs": 18,
+    "pdp_urls": 930,
+    "locs": 2942
+   }
+  },
+  "sitemap:sa_en": {
+   "done_at": "2026-12-07T03:30:46Z",
+   "result": {
+    "new_skus": 282,
+    "new_pairs": 0,
+    "pdp_urls": 282,
+    "locs": 871
+   }
+  },
+  "sitemap:za": {
+   "done_at": "2026-12-07T03:30:48Z",
+   "result": {
+    "new_skus": 146,
+    "new_pairs": 0,
+    "pdp_urls": 146,
+    "locs": 674
+   }
+  },
+  "sitemap:africa_en": {
+   "done_at": "2026-12-07T03:30:58Z",
+   "result": {
+    "new_skus": 417,
+    "new_pairs": 6,
+    "pdp_urls": 417,
+    "locs": 656
+   }
+  },
+  "sitemap:africa_fr": {
+   "done_at": "2026-12-07T03:31:04Z",
+   "result": {
+    "new_skus": 419,
+    "new_pairs": 10,
+    "pdp_urls": 419,
+    "locs": 665
+   }
+  },
+  "sitemap:africa_pt": {
+   "done_at": "2026-12-07T03:31:18Z",
+   "result": {
+    "new_skus": 343,
+    "new_pairs": 1,
+    "pdp_urls": 343,
+    "locs": 596
+   }
+  },
+  "sitemap:al": {
+   "done_at": "2026-12-07T03:31:27Z",
+   "result": {
+    "new_skus": 479,
+    "new_pairs": 0,
+    "pdp_urls": 479,
+    "locs": 1416
+   }
+  },
+  "sitemap:ar": {
+   "done_at": "2026-12-07T03:31:38Z",
+   "result": {
+    "new_skus": 109,
+    "new_pairs": 5,
+    "pdp_urls": 109,
+    "locs": 754
+   }
+  },
+  "sitemap:at": {
+   "done_at": "2026-12-07T03:31:40Z",
+   "result": {
+    "new_skus": 284,
+    "new_pairs": 3,
+    "pdp_urls": 284,
+    "locs": 1228
+   }
+  },
+  "sitemap:az": {
+   "done_at": "2026-12-07T03:31:51Z",
+   "result": {
+    "new_skus": 436,
+    "new_pairs": 22,
+    "pdp_urls": 436,
+    "locs": 1220
+   }
+  },
+  "sitemap:ba": {
+   "done_at": "2026-12-07T03:32:09Z",
+   "result": {
+    "new_skus": 491,
+    "new_pairs": 3,
+    "pdp_urls": 491,
+    "locs": 1411
+   }
+  },
+  "sitemap:bd": {
+   "done_at": "2026-12-07T03:32:12Z",
+   "result": {
+    "new_skus": 151,
+    "new_pairs": 3,
+    "pdp_urls": 151,
+    "locs": 304
+   }
+  },
+  "sitemap:be": {
+   "done_at": "2026-12-07T03:32:15Z",
+   "result": {
+    "new_skus": 224,
+    "new_pairs": 3,
+    "pdp_urls": 224,
+    "locs": 788
+   }
+  },
+  "sitemap:be_fr": {
+   "done_at": "2026-12-07T03:32:18Z",
+   "result": {
+    "new_skus": 218,
+    "new_pairs": 0,
+    "pdp_urls": 218,
+    "locs": 797
+   }
+  },
+  "sitemap:bg": {
+   "done_at": "2026-12-07T03:32:26Z",
+   "result": {
+    "new_skus": 298,
+    "new_pairs": 1,
+    "pdp_urls": 298,
+    "locs": 1376
+   }
+  },
+  "sitemap:ca_fr": {
+   "done_at": "2026-12-07T03:32:29Z",
+   "result": {
+    "new_skus": 212,
+    "new_pairs": 0,
+    "pdp_urls": 212,
+    "locs": 841
+   }
+  },
+  "sitemap:cl": {
+   "done_at": "2026-12-07T03:32:31Z",
+   "result": {
+    "new_skus": 140,
+    "new_pairs": 4,
+    "pdp_urls": 140,
+    "locs": 747
+   }
+  },
+  "sitemap:co": {
+   "done_at": "2026-12-07T03:32:34Z",
+   "result": {
+    "new_skus": 373,
+    "new_pairs": 3,
+    "pdp_urls": 386,
+    "locs": 1686
+   }
+  },
+  "sitemap:hr": {
+   "done_at": "2026-12-07T03:32:36Z",
+   "result": {
+    "new_skus": 558,
+    "new_pairs": 3,
+    "pdp_urls": 558,
+    "locs": 1898
+   }
+  },
+  "sitemap:cz": {
+   "done_at": "2026-12-07T03:32:38Z",
+   "result": {
+    "new_skus": 175,
+    "new_pairs": 0,
+    "pdp_urls": 175,
+    "locs": 694
+   }
+  },
+  "sitemap:dk": {
+   "done_at": "2026-12-07T03:32:41Z",
+   "result": {
+    "new_skus": 452,
+    "new_pairs": 0,
+    "pdp_urls": 452,
+    "locs": 1948
+   }
+  },
+  "sitemap:eg": {
+   "done_at": "2026-12-07T03:32:54Z",
+   "result": {
+    "new_skus": 181,
+    "new_pairs": 1,
+    "pdp_urls": 181,
+    "locs": 388
+   }
+  },
+  "sitemap:ee": {
+   "done_at": "2026-12-07T03:33:08Z",
+   "result": {
+    "new_skus": 334,
+    "new_pairs": 0,
+    "pdp_urls": 334,
+    "locs": 1680
+   }
+  },
+  "sitemap:fi": {
+   "done_at": "2026-12-07T03:33:11Z",
+   "result": {
+    "new_skus": 482,
+    "new_pairs": 10,
+    "pdp_urls": 482,
+    "locs": 1971
+   }
+  },
+  "sitemap:gr": {
+   "done_at": "2026-12-07T03:33:23Z",
+   "result": {
+    "new_skus": 512,
+    "new_pairs": 0,
+    "pdp_urls": 512,
+    "locs": 1978
+   }
+  },
+  "sitemap:hk": {
+   "done_at": "2026-12-07T03:33:25Z",
+   "result": {
+    "new_skus": 274,
+    "new_pairs": 72,
+    "pdp_urls": 274,
+    "locs": 1492
+   }
+  },
+  "sitemap:hk_en": {
+   "done_at": "2026-12-07T03:33:27Z",
+   "result": {
+    "new_skus": 274,
+    "new_pairs": 0,
+    "pdp_urls": 274,
+    "locs": 1487
+   }
+  },
+  "sitemap:hu": {
+   "done_at": "2026-12-07T03:33:30Z",
+   "result": {
+    "new_skus": 360,
+    "new_pairs": 0,
+    "pdp_urls": 361,
+    "locs": 1244
+   }
+  },
+  "sitemap:iran": {
+   "done_at": "2026-12-07T03:33:32Z",
+   "result": {
+    "new_skus": 148,
+    "new_pairs": 1,
+    "pdp_urls": 148,
+    "locs": 184
+   }
+  },
+  "sitemap:ie": {
+   "done_at": "2026-12-07T03:33:35Z",
+   "result": {
+    "new_skus": 305,
+    "new_pairs": 0,
+    "pdp_urls": 305,
+    "locs": 793
+   }
+  },
+  "sitemap:il": {
+   "done_at": "2026-12-07T03:33:37Z",
+   "result": {
+    "new_skus": 262,
+    "new_pairs": 0,
+    "pdp_urls": 262,
+    "locs": 780
+   }
+  },
+  "sitemap:kz_kz": {
+   "done_at": "2026-12-07T03:33:39Z",
+   "result": {
+    "new_skus": 400,
+    "new_pairs": 0,
+    "pdp_urls": 400,
+    "locs": 1271
+   }
+  },
+  "sitemap:kz_ru": {
+   "done_at": "2026-12-07T03:33:42Z",
+   "result": {
+    "new_skus": 385,
+    "new_pairs": 0,
+    "pdp_urls": 385,
+    "locs": 1221
+   }
+  },
+  "sitemap:lv": {
+   "done_at": "2026-12-07T03:33:44Z",
+   "result": {
+    "new_skus": 323,
+    "new_pairs": 0,
+    "pdp_urls": 323,
+    "locs": 1702
+   }
+  },
+  "sitemap:levant": {
+   "done_at": "2026-12-07T03:33:58Z",
+   "result": {
+    "new_skus": 520,
+    "new_pairs": 5,
+    "pdp_urls": 520,
+    "locs": 1436
+   }
+  },
+  "sitemap:levant_ar": {
+   "done_at": "2026-12-07T03:34:16Z",
+   "result": {
+    "new_skus": 500,
+    "new_pairs": 0,
+    "pdp_urls": 500,
+    "locs": 1379
+   }
+  },
+  "sitemap:lt": {
+   "done_at": "2026-12-07T03:34:18Z",
+   "result": {
+    "new_skus": 321,
+    "new_pairs": 0,
+    "pdp_urls": 321,
+    "locs": 1705
+   }
+  },
+  "sitemap:mx": {
+   "done_at": "2026-12-07T03:34:29Z",
+   "result": {
+    "new_skus": 596,
+    "new_pairs": 8,
+    "pdp_urls": 596,
+    "locs": 2608
+   }
+  },
+  "sitemap:mm": {
+   "done_at": "2026-12-07T03:34:31Z",
+   "result": {
+    "new_skus": 331,
+    "new_pairs": 1,
+    "pdp_urls": 331,
+    "locs": 387
+   }
+  },
+  "sitemap:mk": {
+   "done_at": "2026-12-07T03:34:51Z",
+   "result": {
+    "new_skus": 468,
+    "new_pairs": 0,
+    "pdp_urls": 468,
+    "locs": 1396
+   }
+  },
+  "sitemap:nz": {
+   "done_at": "2026-12-07T03:35:11Z",
+   "result": {
+    "new_skus": 398,
+    "new_pairs": 0,
+    "pdp_urls": 398,
+    "locs": 1864
+   }
+  },
+  "sitemap:n_africa": {
+   "done_at": "2026-12-07T03:35:24Z",
+   "result": {
+    "new_skus": 190,
+    "new_pairs": 2,
+    "pdp_urls": 190,
+    "locs": 578
+   }
+  },
+  "sitemap:no": {
+   "done_at": "2026-12-07T03:35:26Z",
+   "result": {
+    "new_skus": 447,
+    "new_pairs": 0,
+    "pdp_urls": 447,
+    "locs": 1919
+   }
+  },
+  "sitemap:pk": {
+   "done_at": "2026-12-07T03:35:28Z",
+   "result": {
+    "new_skus": 207,
+    "new_pairs": 0,
+    "pdp_urls": 207,
+    "locs": 417
+   }
+  },
+  "sitemap:latin": {
+   "done_at": "2026-12-07T03:35:39Z",
+   "result": {
+    "new_skus": 457,
+    "new_pairs": 0,
+    "pdp_urls": 457,
+    "locs": 1129
+   }
+  },
+  "sitemap:latin_en": {
+   "done_at": "2026-12-07T03:35:48Z",
+   "result": {
+    "new_skus": 383,
+    "new_pairs": 0,
+    "pdp_urls": 383,
+    "locs": 656
+   }
+  },
+  "sitemap:py": {
+   "done_at": "2026-12-07T03:36:00Z",
+   "result": {
+    "new_skus": 343,
+    "new_pairs": 0,
+    "pdp_urls": 343,
+    "locs": 812
+   }
+  },
+  "sitemap:pe": {
+   "done_at": "2026-12-07T03:36:20Z",
+   "result": {
+    "new_skus": 219,
+    "new_pairs": 0,
+    "pdp_urls": 219,
+    "locs": 1472
+   }
+  },
+  "sitemap:ph": {
+   "done_at": "2026-12-07T03:36:22Z",
+   "result": {
+    "new_skus": 523,
+    "new_pairs": 1,
+    "pdp_urls": 525,
+    "locs": 1975
+   }
+  },
+  "sitemap:ps": {
+   "done_at": "2026-12-07T03:36:23Z",
+   "result": {
+    "new_skus": 133,
+    "new_pairs": 0,
+    "pdp_urls": 133,
+    "locs": 175
+   }
+  },
+  "sitemap:pt": {
+   "done_at": "2026-12-07T03:36:36Z",
+   "result": {
+    "new_skus": 583,
+    "new_pairs": 4,
+    "pdp_urls": 588,
+    "locs": 1712
+   }
+  },
+  "sitemap:ro": {
+   "done_at": "2026-12-07T03:36:40Z",
+   "result": {
+    "new_skus": 315,
+    "new_pairs": 0,
+    "pdp_urls": 315,
+    "locs": 1443
+   }
+  },
+  "sitemap:ru": {
+   "done_at": "2026-12-07T03:36:42Z",
+   "result": {
+    "new_skus": 969,
+    "new_pairs": 191,
+    "pdp_urls": 969,
+    "locs": 3353
+   }
+  },
+  "sitemap:sa": {
+   "done_at": "2026-12-07T03:36:44Z",
+   "result": {
+    "new_skus": 318,
+    "new_pairs": 0,
+    "pdp_urls": 318,
+    "locs": 893
+   }
+  },
+  "sitemap:rs": {
+   "done_at": "2026-12-07T03:36:46Z",
+   "result": {
+    "new_skus": 542,
+    "new_pairs": 0,
+    "pdp_urls": 542,
+    "locs": 1454
+   }
+  },
+  "sitemap:sk": {
+   "done_at": "2026-12-07T03:36:48Z",
+   "result": {
+    "new_skus": 169,
+    "new_pairs": 0,
+    "pdp_urls": 169,
+    "locs": 680
+   }
+  },
+  "sitemap:si": {
+   "done_at": "2026-12-07T03:36:50Z",
+   "result": {
+    "new_skus": 548,
+    "new_pairs": 0,
+    "pdp_urls": 548,
+    "locs": 1885
+   }
+  },
+  "sitemap:se": {
+   "done_at": "2026-12-07T03:37:05Z",
+   "result": {
+    "new_skus": 449,
+    "new_pairs": 0,
+    "pdp_urls": 449,
+    "locs": 1924
+   }
+  },
+  "sitemap:ch": {
+   "done_at": "2026-12-07T03:37:26Z",
+   "result": {
+    "new_skus": 245,
+    "new_pairs": 0,
+    "pdp_urls": 245,
+    "locs": 1291
+   }
+  },
+  "sitemap:ch_fr": {
+   "done_at": "2026-12-07T03:37:28Z",
+   "result": {
+    "new_skus": 248,
+    "new_pairs": 0,
+    "pdp_urls": 254,
+    "locs": 1313
+   }
+  },
+  "sitemap:tw": {
+   "done_at": "2026-12-07T03:37:42Z",
+   "result": {
+    "new_skus": 583,
+    "new_pairs": 53,
+    "pdp_urls": 583,
+    "locs": 2283
+   }
+  },
+  "sitemap:th": {
+   "done_at": "2026-12-07T03:37:44Z",
+   "result": {
+    "new_skus": 230,
+    "new_pairs": 5,
+    "pdp_urls": 231,
+    "locs": 981
+   }
+  },
+  "sitemap:tr": {
+   "done_at": "2026-12-07T03:37:46Z",
+   "result": {
+    "new_skus": 249,
+    "new_pairs": 4,
+    "pdp_urls": 249,
+    "locs": 898
+   }
+  },
+  "sitemap:ae_ar": {
+   "done_at": "2026-12-07T03:37:58Z",
+   "result": {
+    "new_skus": 845,
+    "new_pairs": 0,
+    "pdp_urls": 931,
+    "locs": 2884
+   }
+  },
+  "sitemap:ua": {
+   "done_at": "2026-12-07T03:38:00Z",
+   "result": {
+    "new_skus": 166,
+    "new_pairs": 0,
+    "pdp_urls": 166,
+    "locs": 693
+   }
+  },
+  "sitemap:uy": {
+   "done_at": "2026-12-07T03:38:18Z",
+   "result": {
+    "new_skus": 249,
+    "new_pairs": 0,
+    "pdp_urls": 249,
+    "locs": 441
+   }
+  },
+  "sitemap:uz_uz": {
+   "done_at": "2026-12-07T03:38:25Z",
+   "result": {
+    "new_skus": 358,
+    "new_pairs": 0,
+    "pdp_urls": 358,
+    "locs": 538
+   }
+  },
+  "sitemap:uz_ru": {
+   "done_at": "2026-12-07T03:38:31Z",
+   "result": {
+    "new_skus": 359,
+    "new_pairs": 0,
+    "pdp_urls": 359,
+    "locs": 539
+   }
+  },
+  "sitemap:vn": {
+   "done_at": "2026-12-07T03:38:33Z",
+   "result": {
+    "new_skus": 394,
+    "new_pairs": 0,
+    "pdp_urls": 394,
+    "locs": 1393
+   }
+  },
+  "sitemap:iq_ar": {
+   "done_at": "2026-12-07T03:38:50Z",
+   "result": {
+    "new_skus": 481,
+    "new_pairs": 0,
+    "pdp_urls": 481,
+    "locs": 1421
+   }
+  },
+  "sitemap:iq_ku": {
+   "done_at": "2026-12-07T03:38:59Z",
+   "result": {
+    "new_skus": 377,
+    "new_pairs": 1,
+    "pdp_urls": 377,
+    "locs": 1139
+   }
+  },
+  "sitemap:lb": {
+   "done_at": "2026-12-07T03:39:01Z",
+   "result": {
+    "new_skus": 335,
+    "new_pairs": 0,
+    "pdp_urls": 335,
+    "locs": 823
+   }
+  },
+  "sitemap:mn": {
+   "done_at": "2026-12-07T03:39:03Z",
+   "result": {
+    "new_skus": 327,
+    "new_pairs": 0,
+    "pdp_urls": 327,
+    "locs": 873
+   }
+  }
+ },
+ "03_backfill": {
+  "cdx:kr": {
+   "done_at": "2026-12-07T21:49:29Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:jp": {
+   "done_at": "2026-12-07T21:51:29Z",
+   "result": {
+    "new_skus": 200,
+    "new_pairs": 1,
+    "urls": 1069,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:az": {
+   "done_at": "2026-12-08T01:15:31Z",
+   "result": {
+    "new_skus": 360,
+    "new_pairs": 0,
+    "urls": 687,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:ba": {
+   "done_at": "2026-12-08T01:18:12Z",
+   "result": {
+    "new_skus": 129,
+    "new_pairs": 0,
+    "urls": 302,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:bd": {
+   "done_at": "2026-12-08T01:21:41Z",
+   "result": {
+    "new_skus": 202,
+    "new_pairs": 0,
+    "urls": 326,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:lb": {
+   "done_at": "2026-12-08T03:29:14Z",
+   "result": {
+    "new_skus": 334,
+    "new_pairs": 3,
+    "urls": 601,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:levant_ar": {
+   "done_at": "2026-12-08T03:39:12Z",
+   "result": {
+    "new_skus": 217,
+    "new_pairs": 0,
+    "urls": 348,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:mk": {
+   "done_at": "2026-12-08T03:55:04Z",
+   "result": {
+    "new_skus": 105,
+    "new_pairs": 0,
+    "urls": 530,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:mm": {
+   "done_at": "2026-12-08T03:56:56Z",
+   "result": {
+    "new_skus": 251,
+    "new_pairs": 1,
+    "urls": 521,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:ps": {
+   "done_at": "2026-12-08T04:30:39Z",
+   "result": {
+    "new_skus": 85,
+    "new_pairs": 0,
+    "urls": 191,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:py": {
+   "done_at": "2026-12-08T04:36:07Z",
+   "result": {
+    "new_skus": 634,
+    "new_pairs": 5,
+    "urls": 697,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:si": {
+   "done_at": "2026-12-08T05:22:08Z",
+   "result": {
+    "new_skus": 144,
+    "new_pairs": 1,
+    "urls": 354,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:sk": {
+   "done_at": "2026-12-08T05:27:34Z",
+   "result": {
+    "new_skus": 382,
+    "new_pairs": 1,
+    "urls": 961,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdx:uz_ru": {
+   "done_at": "2026-12-08T05:48:01Z",
+   "result": {
+    "new_skus": 30,
+    "new_pairs": 0,
+    "urls": 331,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:uk:2019-2021": {
+   "done_at": "2026-12-08T08:05:17Z",
+   "result": {
+    "urls": 850
+   }
+  },
+  "cdxslice:es:2019-2021": {
+   "done_at": "2026-12-08T08:40:28Z",
+   "result": {
+    "urls": 419
+   }
+  },
+  "cdxslice:pl:2010-2014": {
+   "done_at": "2026-12-08T08:44:38Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:id:2010-2014": {
+   "done_at": "2026-12-08T09:40:42Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:id:2019-2021": {
+   "done_at": "2026-12-08T09:43:57Z",
+   "result": {
+    "urls": 722
+   }
+  },
+  "cdxslice:vn:2019-2021": {
+   "done_at": "2026-12-08T10:11:00Z",
+   "result": {
+    "urls": 208
+   }
+  },
+  "cdxslice:tr:2015-2018": {
+   "done_at": "2026-12-08T10:16:12Z",
+   "result": {
+    "urls": 98
+   }
+  },
+  "cdxslice:tr:2022-2026": {
+   "done_at": "2026-12-08T10:19:02Z",
+   "result": {
+    "urls": 890
+   }
+  },
+  "cdxslice:za:2015-2018": {
+   "done_at": "2026-12-08T10:31:06Z",
+   "result": {
+    "urls": 109
+   }
+  },
+  "cdxslice:za:2019-2021": {
+   "done_at": "2026-12-08T10:31:59Z",
+   "result": {
+    "urls": 207
+   }
+  },
+  "cdxslice:eg:2022-2026": {
+   "done_at": "2026-12-08T10:41:39Z",
+   "result": {
+    "urls": 945
+   }
+  },
+  "cdxslice:sa:2022-2026": {
+   "done_at": "2026-12-08T10:49:20Z",
+   "result": {
+    "urls": 1030
+   }
+  },
+  "cdxslice:mx:2019-2021": {
+   "done_at": "2026-12-08T10:53:27Z",
+   "result": {
+    "urls": 202
+   }
+  },
+  "cdxslice:mx:2022-2026": {
+   "done_at": "2026-12-08T10:55:06Z",
+   "result": {
+    "urls": 1659
+   }
+  },
+  "cdxslice:pt:2015-2018": {
+   "done_at": "2026-12-08T10:58:26Z",
+   "result": {
+    "urls": 94
+   }
+  },
+  "cdxslice:pt:2022-2026": {
+   "done_at": "2026-12-08T11:02:33Z",
+   "result": {
+    "urls": 2277
+   }
+  },
+  "cdxslice:at:2019-2021": {
+   "done_at": "2026-12-08T12:48:37Z",
+   "result": {
+    "urls": 139
+   }
+  },
+  "cdxslice:il:2010-2014": {
+   "done_at": "2026-12-08T13:00:28Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:il:2015-2018": {
+   "done_at": "2026-12-08T13:01:10Z",
+   "result": {
+    "urls": 35
+   }
+  },
+  "cdxslice:il:2022-2026": {
+   "done_at": "2026-12-08T13:03:46Z",
+   "result": {
+    "urls": 637
+   }
+  },
+  "cdxslice:cl:2010-2014": {
+   "done_at": "2026-12-08T13:11:39Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:pe:2015-2018": {
+   "done_at": "2026-12-08T13:21:45Z",
+   "result": {
+    "urls": 90
+   }
+  },
+  "cdxslice:ar:2010-2014": {
+   "done_at": "2026-12-08T13:26:24Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:ar:2019-2021": {
+   "done_at": "2026-12-08T13:30:20Z",
+   "result": {
+    "urls": 91
+   }
+  },
+  "cdxslice:ae_ar:2010-2014": {
+   "done_at": "2026-12-08T13:32:41Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:africa_en:2019-2021": {
+   "done_at": "2026-12-08T13:41:05Z",
+   "result": {
+    "urls": 100
+   }
+  },
+  "cdxslice:africa_fr:2010-2014": {
+   "done_at": "2026-12-08T13:44:29Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:africa_fr:2015-2018": {
+   "done_at": "2026-12-08T13:45:08Z",
+   "result": {
+    "urls": 67
+   }
+  },
+  "cdxslice:africa_fr:2022-2026": {
+   "done_at": "2026-12-08T13:47:55Z",
+   "result": {
+    "urls": 596
+   }
+  },
+  "cdxslice:africa_pt:2010-2014": {
+   "done_at": "2026-12-08T13:49:50Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:africa_pt:2019-2021": {
+   "done_at": "2026-12-08T13:51:51Z",
+   "result": {
+    "urls": 222
+   }
+  },
+  "cdxslice:africa_pt:2022-2026": {
+   "done_at": "2026-12-08T13:52:15Z",
+   "result": {
+    "urls": 262
+   }
+  },
+  "cdxslice:al:2010-2014": {
+   "done_at": "2026-12-08T13:52:35Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:al:2015-2018": {
+   "done_at": "2026-12-08T13:53:08Z",
+   "result": {
+    "urls": 21
+   }
+  },
+  "cdxslice:al:2019-2021": {
+   "done_at": "2026-12-08T13:53:51Z",
+   "result": {
+    "urls": 95
+   }
+  },
+  "cdxslice:al:2022-2026": {
+   "done_at": "2026-12-08T13:54:19Z",
+   "result": {
+    "urls": 156
+   }
+  },
+  "cdx:al": {
+   "done_at": "2026-12-08T13:54:20Z",
+   "result": {
+    "new_skus": 72,
+    "new_pairs": 0,
+    "urls": 272,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:be_fr:2015-2018": {
+   "done_at": "2026-12-08T13:56:19Z",
+   "result": {
+    "urls": 85
+   }
+  },
+  "cdxslice:bg:2019-2021": {
+   "done_at": "2026-12-08T14:05:07Z",
+   "result": {
+    "urls": 53
+   }
+  },
+  "cdxslice:bg:2022-2026": {
+   "done_at": "2026-12-08T14:05:40Z",
+   "result": {
+    "urls": 677
+   }
+  },
+  "cdxslice:ca_fr:2010-2014": {
+   "done_at": "2026-12-08T14:07:31Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:cz:2019-2021": {
+   "done_at": "2026-12-08T14:27:21Z",
+   "result": {
+    "urls": 355
+   }
+  },
+  "cdxslice:dk:2010-2014": {
+   "done_at": "2026-12-08T14:31:34Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:ee:2019-2021": {
+   "done_at": "2026-12-08T14:41:31Z",
+   "result": {
+    "urls": 295
+   }
+  },
+  "cdxslice:fi:2022-2026": {
+   "done_at": "2026-12-08T14:50:41Z",
+   "result": {
+    "urls": 994
+   }
+  },
+  "cdxslice:hk:2019-2021": {
+   "done_at": "2026-12-08T14:55:13Z",
+   "result": {
+    "urls": 181
+   }
+  },
+  "cdxslice:hk:2022-2026": {
+   "done_at": "2026-12-08T14:57:35Z",
+   "result": {
+    "urls": 969
+   }
+  },
+  "cdxslice:hr:2015-2018": {
+   "done_at": "2026-12-08T15:08:56Z",
+   "result": {
+    "urls": 62
+   }
+  },
+  "cdxslice:hr:2019-2021": {
+   "done_at": "2026-12-08T15:10:49Z",
+   "result": {
+    "urls": 177
+   }
+  },
+  "cdxslice:hr:2022-2026": {
+   "done_at": "2026-12-08T15:12:45Z",
+   "result": {
+    "urls": 1019
+   }
+  },
+  "cdxslice:ie:2010-2014": {
+   "done_at": "2026-12-08T15:21:48Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:ie:2019-2021": {
+   "done_at": "2026-12-08T15:24:54Z",
+   "result": {
+    "urls": 59
+   }
+  },
+  "cdxslice:iq_ar:2010-2014": {
+   "done_at": "2026-12-08T15:26:36Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:iq_ar:2015-2018": {
+   "done_at": "2026-12-08T15:27:30Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:iq_ar:2019-2021": {
+   "done_at": "2026-12-08T15:29:03Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:iq_ar:2022-2026": {
+   "done_at": "2026-12-08T15:30:40Z",
+   "result": {
+    "urls": 255
+   }
+  },
+  "cdx:iq_ar": {
+   "done_at": "2026-12-08T15:30:41Z",
+   "result": {
+    "new_skus": 2,
+    "new_pairs": 0,
+    "urls": 255,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:iq_ku:2015-2018": {
+   "done_at": "2026-12-08T15:33:43Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:iq_ku:2022-2026": {
+   "done_at": "2026-12-08T15:35:23Z",
+   "result": {
+    "urls": 835
+   }
+  },
+  "cdxslice:iran:2015-2018": {
+   "done_at": "2026-12-08T15:37:58Z",
+   "result": {
+    "urls": 136
+   }
+  },
+  "cdxslice:iran:2019-2021": {
+   "done_at": "2026-12-08T15:39:42Z",
+   "result": {
+    "urls": 209
+   }
+  },
+  "cdxslice:iran:2022-2026": {
+   "done_at": "2026-12-08T15:41:07Z",
+   "result": {
+    "urls": 317
+   }
+  },
+  "cdxslice:kz_kz:2015-2018": {
+   "done_at": "2026-12-08T15:44:08Z",
+   "result": {
+    "urls": 1
+   }
+  },
+  "cdxslice:kz_kz:2019-2021": {
+   "done_at": "2026-12-08T15:45:09Z",
+   "result": {
+    "urls": 164
+   }
+  },
+  "cdxslice:kz_kz:2022-2026": {
+   "done_at": "2026-12-08T15:45:20Z",
+   "result": {
+    "urls": 646
+   }
+  },
+  "cdxslice:kz_ru:2010-2014": {
+   "done_at": "2026-12-08T15:45:50Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:kz_ru:2015-2018": {
+   "done_at": "2026-12-08T15:47:55Z",
+   "result": {
+    "urls": 113
+   }
+  },
+  "cdxslice:kz_ru:2022-2026": {
+   "done_at": "2026-12-08T15:50:40Z",
+   "result": {
+    "urls": 505
+   }
+  },
+  "cdxslice:latin:2022-2026": {
+   "done_at": "2026-12-08T15:58:06Z",
+   "result": {
+    "urls": 1138
+   }
+  },
+  "cdxslice:in:2019-2021": {
+   "done_at": "2026-12-09T00:31:26Z",
+   "result": {
+    "urls": 1052
+   }
+  },
+  "cdxslice:nl:2022-2026": {
+   "done_at": "2026-12-09T01:19:24Z",
+   "result": {
+    "urls": 1271
+   }
+  },
+  "cdxslice:br:2019-2021": {
+   "done_at": "2026-12-09T01:34:44Z",
+   "result": {
+    "urls": 312
+   }
+  },
+  "cdxslice:my:2019-2021": {
+   "done_at": "2026-12-09T02:01:29Z",
+   "result": {
+    "urls": 378
+   }
+  },
+  "cdxslice:id:2022-2026": {
+   "done_at": "2026-12-09T02:07:18Z",
+   "result": {
+    "urls": 2856
+   }
+  },
+  "cdxslice:th:2015-2018": {
+   "done_at": "2026-12-09T02:11:38Z",
+   "result": {
+    "urls": 120
+   }
+  },
+  "cdxslice:th:2019-2021": {
+   "done_at": "2026-12-09T02:12:14Z",
+   "result": {
+    "urls": 341
+   }
+  },
+  "cdxslice:th:2022-2026": {
+   "done_at": "2026-12-09T02:14:52Z",
+   "result": {
+    "urls": 1346
+   }
+  },
+  "cdxslice:vn:2022-2026": {
+   "done_at": "2026-12-09T02:28:58Z",
+   "result": {
+    "urls": 1922
+   }
+  },
+  "cdxslice:ae:2019-2021": {
+   "done_at": "2026-12-09T02:37:46Z",
+   "result": {
+    "urls": 275
+   }
+  },
+  "cdxslice:ae:2022-2026": {
+   "done_at": "2026-12-09T02:40:14Z",
+   "result": {
+    "urls": 1713
+   }
+  },
+  "cdxslice:za:2022-2026": {
+   "done_at": "2026-12-09T02:42:14Z",
+   "result": {
+    "urls": 384
+   }
+  },
+  "cdxslice:eg:2015-2018": {
+   "done_at": "2026-12-09T02:45:11Z",
+   "result": {
+    "urls": 133
+   }
+  },
+  "cdxslice:at:2010-2014": {
+   "done_at": "2026-12-09T03:23:27Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:at:2015-2018": {
+   "done_at": "2026-12-09T03:25:28Z",
+   "result": {
+    "urls": 47
+   }
+  },
+  "cdxslice:pe:2019-2021": {
+   "done_at": "2026-12-09T03:59:33Z",
+   "result": {
+    "urls": 133
+   }
+  },
+  "cdxslice:pe:2022-2026": {
+   "done_at": "2026-12-09T04:01:10Z",
+   "result": {
+    "urls": 673
+   }
+  },
+  "cdxslice:ar:2015-2018": {
+   "done_at": "2026-12-09T04:02:07Z",
+   "result": {
+    "urls": 46
+   }
+  },
+  "cdxslice:ar:2022-2026": {
+   "done_at": "2026-12-09T04:03:53Z",
+   "result": {
+    "urls": 302
+   }
+  },
+  "cdx:ar": {
+   "done_at": "2026-12-09T04:03:54Z",
+   "result": {
+    "new_skus": 44,
+    "new_pairs": 0,
+    "urls": 348,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:ae_ar:2015-2018": {
+   "done_at": "2026-12-09T04:04:39Z",
+   "result": {
+    "urls": 103
+   }
+  },
+  "cdxslice:ae_ar:2019-2021": {
+   "done_at": "2026-12-09T04:05:36Z",
+   "result": {
+    "urls": 113
+   }
+  },
+  "cdxslice:ae_ar:2022-2026": {
+   "done_at": "2026-12-09T04:07:58Z",
+   "result": {
+    "urls": 2107
+   }
+  },
+  "cdx:ae_ar": {
+   "done_at": "2026-12-09T04:07:59Z",
+   "result": {
+    "new_skus": 1137,
+    "new_pairs": 0,
+    "urls": 2323,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:africa_en:2022-2026": {
+   "done_at": "2026-12-09T04:13:49Z",
+   "result": {
+    "urls": 752
+   }
+  },
+  "cdxslice:africa_fr:2019-2021": {
+   "done_at": "2026-12-09T04:14:28Z",
+   "result": {
+    "urls": 88
+   }
+  },
+  "cdx:africa_fr": {
+   "done_at": "2026-12-09T04:14:30Z",
+   "result": {
+    "new_skus": 76,
+    "new_pairs": 0,
+    "urls": 88,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:be_fr:2019-2021": {
+   "done_at": "2026-12-09T04:21:06Z",
+   "result": {
+    "urls": 487
+   }
+  },
+  "cdxslice:be_fr:2022-2026": {
+   "done_at": "2026-12-09T04:22:34Z",
+   "result": {
+    "urls": 755
+   }
+  },
+  "cdxslice:ca_fr:2019-2021": {
+   "done_at": "2026-12-09T04:27:54Z",
+   "result": {
+    "urls": 29
+   }
+  },
+  "cdxslice:ca_fr:2022-2026": {
+   "done_at": "2026-12-09T04:29:28Z",
+   "result": {
+    "urls": 386
+   }
+  },
+  "cdxslice:ch_fr:2022-2026": {
+   "done_at": "2026-12-09T04:36:28Z",
+   "result": {
+    "urls": 802
+   }
+  },
+  "cdxslice:cz:2010-2014": {
+   "done_at": "2026-12-09T04:37:13Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:dk:2015-2018": {
+   "done_at": "2026-12-09T04:45:35Z",
+   "result": {
+    "urls": 39
+   }
+  },
+  "cdxslice:dk:2022-2026": {
+   "done_at": "2026-12-09T04:49:16Z",
+   "result": {
+    "urls": 1112
+   }
+  },
+  "cdxslice:ee:2010-2014": {
+   "done_at": "2026-12-09T04:50:00Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:ee:2015-2018": {
+   "done_at": "2026-12-09T04:51:41Z",
+   "result": {
+    "urls": 25
+   }
+  },
+  "cdxslice:ee:2022-2026": {
+   "done_at": "2026-12-09T04:52:32Z",
+   "result": {
+    "urls": 975
+   }
+  },
+  "cdx:ee": {
+   "done_at": "2026-12-09T04:52:33Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 1000,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:fi:2010-2014": {
+   "done_at": "2026-12-09T04:53:06Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:fi:2015-2018": {
+   "done_at": "2026-12-09T04:54:41Z",
+   "result": {
+    "urls": 38
+   }
+  },
+  "cdxslice:hk_en:2010-2014": {
+   "done_at": "2026-12-09T05:02:32Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:hk_en:2015-2018": {
+   "done_at": "2026-12-09T05:04:21Z",
+   "result": {
+    "urls": 76
+   }
+  },
+  "cdxslice:hu:2010-2014": {
+   "done_at": "2026-12-09T05:13:16Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:kz_kz:2010-2014": {
+   "done_at": "2026-12-09T05:31:21Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:kz_kz": {
+   "done_at": "2026-12-09T05:31:22Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:latin_en:2010-2014": {
+   "done_at": "2026-12-09T05:42:29Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:latin_en:2022-2026": {
+   "done_at": "2026-12-09T05:47:47Z",
+   "result": {
+    "urls": 439
+   }
+  },
+  "cdxslice:levant:2015-2018": {
+   "done_at": "2026-12-09T05:52:06Z",
+   "result": {
+    "urls": 86
+   }
+  },
+  "cdxslice:levant:2022-2026": {
+   "done_at": "2026-12-09T05:55:22Z",
+   "result": {
+    "urls": 1772
+   }
+  },
+  "cdxslice:lt:2015-2018": {
+   "done_at": "2026-12-09T05:58:33Z",
+   "result": {
+    "urls": 35
+   }
+  },
+  "cdxslice:lt:2019-2021": {
+   "done_at": "2026-12-09T06:00:53Z",
+   "result": {
+    "urls": 339
+   }
+  },
+  "cdxslice:lv:2010-2014": {
+   "done_at": "2026-12-09T06:03:56Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:lv:2019-2021": {
+   "done_at": "2026-12-09T06:08:26Z",
+   "result": {
+    "urls": 341
+   }
+  },
+  "cdxslice:mn:2015-2018": {
+   "done_at": "2026-12-09T06:13:23Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:mn:2019-2021": {
+   "done_at": "2026-12-09T06:14:09Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:mn:2022-2026": {
+   "done_at": "2026-12-09T06:15:23Z",
+   "result": {
+    "urls": 530
+   }
+  },
+  "cdxslice:n_africa:2010-2014": {
+   "done_at": "2026-12-09T06:16:20Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:n_africa:2015-2018": {
+   "done_at": "2026-12-09T06:17:46Z",
+   "result": {
+    "urls": 161
+   }
+  },
+  "cdxslice:n_africa:2019-2021": {
+   "done_at": "2026-12-09T06:19:31Z",
+   "result": {
+    "urls": 183
+   }
+  },
+  "cdxslice:n_africa:2022-2026": {
+   "done_at": "2026-12-09T06:20:39Z",
+   "result": {
+    "urls": 332
+   }
+  },
+  "cdx:n_africa": {
+   "done_at": "2026-12-09T06:20:40Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 676,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:no:2022-2026": {
+   "done_at": "2026-12-09T06:29:22Z",
+   "result": {
+    "urls": 1062
+   }
+  },
+  "cdxslice:nz:2015-2018": {
+   "done_at": "2026-12-09T06:32:19Z",
+   "result": {
+    "urls": 67
+   }
+  },
+  "cdxslice:nz:2022-2026": {
+   "done_at": "2026-12-09T06:35:43Z",
+   "result": {
+    "urls": 1305
+   }
+  },
+  "cdxslice:pk:2015-2018": {
+   "done_at": "2026-12-09T06:39:38Z",
+   "result": {
+    "urls": 192
+   }
+  },
+  "cdxslice:pk:2019-2021": {
+   "done_at": "2026-12-09T06:40:28Z",
+   "result": {
+    "urls": 112
+   }
+  },
+  "cdxslice:pk:2022-2026": {
+   "done_at": "2026-12-09T06:42:56Z",
+   "result": {
+    "urls": 709
+   }
+  },
+  "cdxslice:ro:2019-2021": {
+   "done_at": "2026-12-09T06:48:36Z",
+   "result": {
+    "urls": 517
+   }
+  },
+  "cdxslice:ro:2022-2026": {
+   "done_at": "2026-12-09T06:49:38Z",
+   "result": {
+    "urls": 747
+   }
+  },
+  "cdxslice:rs:2010-2014": {
+   "done_at": "2026-12-09T06:49:57Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:rs:2015-2018": {
+   "done_at": "2026-12-09T06:50:52Z",
+   "result": {
+    "urls": 56
+   }
+  },
+  "cdxslice:rs:2019-2021": {
+   "done_at": "2026-12-09T06:51:21Z",
+   "result": {
+    "urls": 83
+   }
+  },
+  "cdxslice:ru:2022-2026": {
+   "done_at": "2026-12-09T07:02:35Z",
+   "result": {
+    "urls": 2933
+   }
+  },
+  "cdxslice:sa_en:2019-2021": {
+   "done_at": "2026-12-09T07:07:52Z",
+   "result": {
+    "urls": 320
+   }
+  },
+  "cdxslice:sa_en:2022-2026": {
+   "done_at": "2026-12-09T07:08:51Z",
+   "result": {
+    "urls": 1657
+   }
+  },
+  "cdxslice:ua:2022-2026": {
+   "done_at": "2026-12-09T07:38:52Z",
+   "result": {
+    "urls": 500
+   }
+  },
+  "cdxslice:uz_uz:2010-2014": {
+   "done_at": "2026-12-09T07:44:20Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:uz_uz:2015-2018": {
+   "done_at": "2026-12-09T07:45:03Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:in:2022-2026": {
+   "done_at": "2026-12-09T08:06:27Z",
+   "result": {
+    "urls": 3496
+   }
+  },
+  "cdxslice:de:2010-2014": {
+   "done_at": "2026-12-09T08:14:17Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:es:2015-2018": {
+   "done_at": "2026-12-09T08:46:10Z",
+   "result": {
+    "urls": 388
+   }
+  },
+  "cdxslice:nl:2010-2014": {
+   "done_at": "2026-12-09T08:56:19Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:au:2015-2018": {
+   "done_at": "2026-12-09T09:04:46Z",
+   "result": {
+    "urls": 62
+   }
+  },
+  "cdxslice:au:2022-2026": {
+   "done_at": "2026-12-09T09:08:13Z",
+   "result": {
+    "urls": 1465
+   }
+  },
+  "cdxslice:br:2010-2014": {
+   "done_at": "2026-12-09T09:10:19Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:ca:2015-2018": {
+   "done_at": "2026-12-09T09:17:04Z",
+   "result": {
+    "urls": 290
+   }
+  },
+  "cdxslice:ca:2019-2021": {
+   "done_at": "2026-12-09T09:18:03Z",
+   "result": {
+    "urls": 194
+   }
+  },
+  "cdxslice:tr:2019-2021": {
+   "done_at": "2026-12-09T09:54:30Z",
+   "result": {
+    "urls": 153
+   }
+  },
+  "cdxslice:eg:2010-2014": {
+   "done_at": "2026-12-09T10:03:12Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:eg:2019-2021": {
+   "done_at": "2026-12-09T10:04:52Z",
+   "result": {
+    "urls": 154
+   }
+  },
+  "cdx:eg": {
+   "done_at": "2026-12-09T10:04:53Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 154,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:mx:2015-2018": {
+   "done_at": "2026-12-09T10:13:08Z",
+   "result": {
+    "urls": 75
+   }
+  },
+  "cdxslice:pt:2019-2021": {
+   "done_at": "2026-12-09T10:16:30Z",
+   "result": {
+    "urls": 375
+   }
+  },
+  "cdxslice:be:2022-2026": {
+   "done_at": "2026-12-09T10:24:57Z",
+   "result": {
+    "urls": 869
+   }
+  },
+  "cdxslice:ch:2022-2026": {
+   "done_at": "2026-12-09T10:32:52Z",
+   "result": {
+    "urls": 1058
+   }
+  },
+  "cdxslice:at:2022-2026": {
+   "done_at": "2026-12-09T10:33:34Z",
+   "result": {
+    "urls": 896
+   }
+  },
+  "cdx:at": {
+   "done_at": "2026-12-09T10:33:36Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 896,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:il:2019-2021": {
+   "done_at": "2026-12-09T10:41:51Z",
+   "result": {
+    "urls": 157
+   }
+  },
+  "cdx:il": {
+   "done_at": "2026-12-09T10:41:53Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 157,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:africa_pt:2015-2018": {
+   "done_at": "2026-12-09T11:03:30Z",
+   "result": {
+    "urls": 34
+   }
+  },
+  "cdx:africa_pt": {
+   "done_at": "2026-12-09T11:03:31Z",
+   "result": {
+    "new_skus": 31,
+    "new_pairs": 0,
+    "urls": 34,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:bg:2015-2018": {
+   "done_at": "2026-12-09T11:08:43Z",
+   "result": {
+    "urls": 40
+   }
+  },
+  "cdxslice:ca_fr:2015-2018": {
+   "done_at": "2026-12-09T11:09:43Z",
+   "result": {
+    "urls": 32
+   }
+  },
+  "cdx:ca_fr": {
+   "done_at": "2026-12-09T11:09:44Z",
+   "result": {
+    "new_skus": 31,
+    "new_pairs": 1,
+    "urls": 32,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:ch_fr:2010-2014": {
+   "done_at": "2026-12-09T11:10:24Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:fi:2019-2021": {
+   "done_at": "2026-12-09T11:22:54Z",
+   "result": {
+    "urls": 126
+   }
+  },
+  "cdx:fi": {
+   "done_at": "2026-12-09T11:22:55Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 126,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:hk:2010-2014": {
+   "done_at": "2026-12-09T11:23:30Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:hk_en:2022-2026": {
+   "done_at": "2026-12-09T11:29:12Z",
+   "result": {
+    "urls": 901
+   }
+  },
+  "cdxslice:hr:2010-2014": {
+   "done_at": "2026-12-09T11:30:00Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:hr": {
+   "done_at": "2026-12-09T11:30:01Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:ie:2015-2018": {
+   "done_at": "2026-12-09T11:37:22Z",
+   "result": {
+    "urls": 30
+   }
+  },
+  "cdxslice:iq_ku:2010-2014": {
+   "done_at": "2026-12-09T11:39:24Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:iq_ku:2019-2021": {
+   "done_at": "2026-12-09T11:41:00Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:iq_ku": {
+   "done_at": "2026-12-09T11:41:01Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:iran:2010-2014": {
+   "done_at": "2026-12-09T11:41:44Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:iran": {
+   "done_at": "2026-12-09T11:41:45Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:kz_ru:2019-2021": {
+   "done_at": "2026-12-09T11:42:16Z",
+   "result": {
+    "urls": 203
+   }
+  },
+  "cdx:kz_ru": {
+   "done_at": "2026-12-09T11:42:17Z",
+   "result": {
+    "new_skus": 183,
+    "new_pairs": 0,
+    "urls": 203,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:latin_en:2019-2021": {
+   "done_at": "2026-12-09T11:52:16Z",
+   "result": {
+    "urls": 105
+   }
+  },
+  "cdxslice:lt:2010-2014": {
+   "done_at": "2026-12-09T11:57:25Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:lv:2015-2018": {
+   "done_at": "2026-12-09T12:00:26Z",
+   "result": {
+    "urls": 41
+   }
+  },
+  "cdxslice:lv:2022-2026": {
+   "done_at": "2026-12-09T12:01:57Z",
+   "result": {
+    "urls": 853
+   }
+  },
+  "cdx:lv": {
+   "done_at": "2026-12-09T12:01:58Z",
+   "result": {
+    "new_skus": 40,
+    "new_pairs": 0,
+    "urls": 894,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:no:2010-2014": {
+   "done_at": "2026-12-09T12:05:54Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:no:2015-2018": {
+   "done_at": "2026-12-09T12:07:28Z",
+   "result": {
+    "urls": 39
+   }
+  },
+  "cdxslice:no:2019-2021": {
+   "done_at": "2026-12-09T12:09:23Z",
+   "result": {
+    "urls": 124
+   }
+  },
+  "cdx:no": {
+   "done_at": "2026-12-09T12:09:24Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 163,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:nz:2010-2014": {
+   "done_at": "2026-12-09T12:10:23Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:nz:2019-2021": {
+   "done_at": "2026-12-09T12:11:17Z",
+   "result": {
+    "urls": 143
+   }
+  },
+  "cdx:nz": {
+   "done_at": "2026-12-09T12:11:18Z",
+   "result": {
+    "new_skus": 120,
+    "new_pairs": 0,
+    "urls": 143,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:rs:2022-2026": {
+   "done_at": "2026-12-09T12:19:40Z",
+   "result": {
+    "urls": 693
+   }
+  },
+  "cdx:rs": {
+   "done_at": "2026-12-09T12:19:41Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 693,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:ru:2015-2018": {
+   "done_at": "2026-12-09T12:23:30Z",
+   "result": {
+    "urls": 314
+   }
+  },
+  "cdxslice:sa_en:2015-2018": {
+   "done_at": "2026-12-09T12:28:01Z",
+   "result": {
+    "urls": 99
+   }
+  },
+  "cdxslice:ua:2019-2021": {
+   "done_at": "2026-12-09T12:48:44Z",
+   "result": {
+    "urls": 120
+   }
+  },
+  "cdxslice:uy:2010-2014": {
+   "done_at": "2026-12-09T12:49:23Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:uy:2019-2021": {
+   "done_at": "2026-12-09T12:52:29Z",
+   "result": {
+    "urls": 41
+   }
+  },
+  "cdxslice:uy:2022-2026": {
+   "done_at": "2026-12-09T12:53:05Z",
+   "result": {
+    "urls": 165
+   }
+  },
+  "cdxslice:uz_uz:2022-2026": {
+   "done_at": "2026-12-09T12:54:32Z",
+   "result": {
+    "urls": 170
+   }
+  },
+  "cdxslice:pl:2022-2026": {
+   "done_at": "2026-12-09T13:35:46Z",
+   "result": {
+    "urls": 1475
+   }
+  },
+  "cdxslice:ph:2022-2026": {
+   "done_at": "2026-12-09T14:15:48Z",
+   "result": {
+    "urls": 3385
+   }
+  },
+  "cdxslice:vn:2010-2014": {
+   "done_at": "2026-12-09T14:16:28Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:za:2010-2014": {
+   "done_at": "2026-12-09T14:23:38Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:za": {
+   "done_at": "2026-12-09T14:23:39Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:africa_en:2010-2014": {
+   "done_at": "2026-12-09T15:02:56Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:bg:2010-2014": {
+   "done_at": "2026-12-09T15:09:30Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:bg": {
+   "done_at": "2026-12-09T15:09:31Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:cz:2022-2026": {
+   "done_at": "2026-12-09T15:14:59Z",
+   "result": {
+    "urls": 884
+   }
+  },
+  "cdxslice:hu:2019-2021": {
+   "done_at": "2026-12-09T15:23:11Z",
+   "result": {
+    "urls": 182
+   }
+  },
+  "cdxslice:hu:2022-2026": {
+   "done_at": "2026-12-09T15:23:56Z",
+   "result": {
+    "urls": 938
+   }
+  },
+  "cdxslice:ie:2022-2026": {
+   "done_at": "2026-12-09T15:24:48Z",
+   "result": {
+    "urls": 222
+   }
+  },
+  "cdx:ie": {
+   "done_at": "2026-12-09T15:24:50Z",
+   "result": {
+    "new_skus": 171,
+    "new_pairs": 0,
+    "urls": 222,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:mn:2010-2014": {
+   "done_at": "2026-12-09T15:38:46Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:mn": {
+   "done_at": "2026-12-09T15:38:47Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:tw:2022-2026": {
+   "done_at": "2026-12-09T16:09:16Z",
+   "result": {
+    "urls": 1127
+   }
+  },
+  "cdxslice:ua:2015-2018": {
+   "done_at": "2026-12-09T16:12:38Z",
+   "result": {
+    "urls": 163
+   }
+  },
+  "cdxslice:uy:2015-2018": {
+   "done_at": "2026-12-09T16:13:28Z",
+   "result": {
+    "urls": 31
+   }
+  },
+  "cdx:uy": {
+   "done_at": "2026-12-09T16:13:30Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 31,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:uz_uz:2019-2021": {
+   "done_at": "2026-12-09T16:13:41Z",
+   "result": {
+    "urls": 7
+   }
+  },
+  "cdx:uz_uz": {
+   "done_at": "2026-12-09T16:13:42Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 7,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:br:2022-2026": {
+   "done_at": "2026-12-09T17:04:20Z",
+   "result": {
+    "urls": 535
+   }
+  },
+  "cdxslice:sg:2022-2026": {
+   "done_at": "2026-12-09T17:14:41Z",
+   "result": {
+    "urls": 1447
+   }
+  },
+  "cdxslice:my:2015-2018": {
+   "done_at": "2026-12-09T17:16:48Z",
+   "result": {
+    "urls": 122
+   }
+  },
+  "cdxslice:ph:2015-2018": {
+   "done_at": "2026-12-09T17:26:29Z",
+   "result": {
+    "urls": 122
+   }
+  },
+  "cdxslice:sa:2019-2021": {
+   "done_at": "2026-12-09T17:41:26Z",
+   "result": {
+    "urls": 160
+   }
+  },
+  "cdxslice:mx:2010-2014": {
+   "done_at": "2026-12-09T17:42:00Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:mx": {
+   "done_at": "2026-12-09T17:42:01Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:ch_fr:2019-2021": {
+   "done_at": "2026-12-09T18:17:16Z",
+   "result": {
+    "urls": 213
+   }
+  },
+  "cdxslice:hu:2015-2018": {
+   "done_at": "2026-12-09T18:25:22Z",
+   "result": {
+    "urls": 72
+   }
+  },
+  "cdx:hu": {
+   "done_at": "2026-12-09T18:25:23Z",
+   "result": {
+    "new_skus": 67,
+    "new_pairs": 0,
+    "urls": 72,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:latin_en:2015-2018": {
+   "done_at": "2026-12-09T18:32:18Z",
+   "result": {
+    "urls": 68
+   }
+  },
+  "cdx:latin_en": {
+   "done_at": "2026-12-09T18:32:19Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 68,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:pk:2010-2014": {
+   "done_at": "2026-12-09T18:40:18Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:pk": {
+   "done_at": "2026-12-09T18:40:19Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:ro:2015-2018": {
+   "done_at": "2026-12-09T18:44:37Z",
+   "result": {
+    "urls": 51
+   }
+  },
+  "cdxslice:sa_en:2010-2014": {
+   "done_at": "2026-12-09T18:48:21Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:sa_en": {
+   "done_at": "2026-12-09T18:48:22Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:tw:2019-2021": {
+   "done_at": "2026-12-09T19:10:37Z",
+   "result": {
+    "urls": 119
+   }
+  },
+  "cdxslice:ph:2010-2014": {
+   "done_at": "2026-12-09T20:17:27Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:cl:2019-2021": {
+   "done_at": "2026-12-09T20:57:08Z",
+   "result": {
+    "urls": 90
+   }
+  },
+  "cdxslice:levant:2010-2014": {
+   "done_at": "2026-12-09T21:18:10Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:tw:2010-2014": {
+   "done_at": "2026-12-09T21:42:25Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdxslice:ua:2010-2014": {
+   "done_at": "2026-12-09T21:45:30Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:ua": {
+   "done_at": "2026-12-09T21:45:31Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:it:2022-2026": {
+   "done_at": "2026-12-09T22:14:49Z",
+   "result": {
+    "urls": 2357
+   }
+  },
+  "cdxslice:my:2022-2026": {
+   "done_at": "2026-12-09T22:41:42Z",
+   "result": {
+    "urls": 1441
+   }
+  },
+  "cdxslice:dk:2019-2021": {
+   "done_at": "2026-12-09T23:43:54Z",
+   "result": {
+    "urls": 110
+   }
+  },
+  "cdx:dk": {
+   "done_at": "2026-12-09T23:43:56Z",
+   "result": {
+    "new_skus": 75,
+    "new_pairs": 0,
+    "urls": 110,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:ca:2022-2026": {
+   "done_at": "2026-12-10T01:27:25Z",
+   "result": {
+    "urls": 726
+   }
+  },
+  "cdxslice:ph:2019-2021": {
+   "done_at": "2026-12-10T01:41:18Z",
+   "result": {
+    "urls": 445
+   }
+  },
+  "cdx:ph": {
+   "done_at": "2026-12-10T01:41:19Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 445,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:tr:2010-2014": {
+   "done_at": "2026-12-10T01:44:34Z",
+   "result": {
+    "urls": 0
+   }
+  },
+  "cdx:tr": {
+   "done_at": "2026-12-10T01:44:35Z",
+   "result": {
+    "new_skus": 0,
+    "new_pairs": 0,
+    "urls": 0,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:africa_en:2015-2018": {
+   "done_at": "2026-12-10T02:30:20Z",
+   "result": {
+    "urls": 86
+   }
+  },
+  "cdx:africa_en": {
+   "done_at": "2026-12-10T02:30:21Z",
+   "result": {
+    "new_skus": 82,
+    "new_pairs": 0,
+    "urls": 86,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:ch_fr:2015-2018": {
+   "done_at": "2026-12-10T02:32:42Z",
+   "result": {
+    "urls": 40
+   }
+  },
+  "cdx:ch_fr": {
+   "done_at": "2026-12-10T02:32:43Z",
+   "result": {
+    "new_skus": 38,
+    "new_pairs": 0,
+    "urls": 40,
+    "truncated": false,
+    "failed_slices": 0,
+    "complete": true
+   }
+  },
+  "cdxslice:ru:2010-2014": {
+   "done_at": "2026-12-10T02:45:49Z",
+   "result": {
+    "urls": 0
+   }
+  }
+ }
+}
